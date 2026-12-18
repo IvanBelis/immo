@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:58:00+01:00",
+  "updated_at": "2026-12-18T17:40:00+01:00",
   "runs": [
     {
       "run_id": "2026-12-18-nulmeting",
@@ -19,7 +19,7 @@
         "raw_listings_scanned": 818,
         "deduplicated_clusters": 452,
         "topkandidaten_new": 43,
-        "licht_afwijkend_new": 16,
+        "licht_afwijkend_new": 15,
         "archived_rejected": 7,
         "biddit_active_matches": 0
       }
@@ -3797,67 +3797,6 @@
         }
       ],
       "ranking_score": 69
-    },
-    {
-      "id": "mechelen-korte-heistraat-43",
-      "status": "actief",
-      "category": "licht_afwijkend",
-      "is_new_in_run": true,
-      "zone": 2,
-      "distance_boom_km": 9.9,
-      "address": "Korte Heistraat 43, 2800 Mechelen (Heffen/Battel-Noord)",
-      "municipality": "Mechelen-Noord / Battel",
-      "postal_code": "2800",
-      "property_type": "Woning",
-      "price_eur": 299000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 299000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "C",
-      "epc_kwh_m2": 238,
-      "bedrooms": 3,
-      "living_area_m2": 115,
-      "outdoor_space": "Tuin / terras",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Straatparkeren in rustige zijstraat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "Sinds 2026-12-03",
-      "first_published_estimate": "2026-12-03",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat in Battel / Mechelen-West richting Willebroek/Heffen (~7,8 km van Boom).",
-      "deviation_reason": "Zone 2 (~7,8 km ten zuidoosten van Boom)",
-      "rejection_reason": null,
-      "highlights": [
-        "Instapklare gezinswoning (115 m², 3 slpk) met EPC C (238 kWh/m²) voor €299.000"
-      ],
-      "agency": "century21.be",
-      "image_url": "https://images.century21.be/eyJrZXkiOiJwcm9wZXJ0eS1hc3NldHMveU1HMk82SUJlWFIwVU5SR0FvQUkvYjVlMjExN2UtYWZkMi00NTNmLTgzZDgtYjg3YmUxYTczNThiLTIuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbCwicmVzaXplIjp7IndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwid2lkdGgiOjMxMCwiaGVpZ2h0IjoxNzd9fX0=",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Korte+Heistraat+43%2C+2800+Mechelen+%28Heffen%2FBattel-Noord%29%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.026696,4.470288",
-      "coordinates": {
-        "lat": 51.026696,
-        "lng": 4.470288
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/ecf07f52-e3cc-3d43-b566-2c08d8ba0956"
-        },
-        {
-          "channel": "Immoweb",
-          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/mechelen/2800/22075007"
-        }
-      ],
-      "ranking_score": 68
     },
     {
       "id": "boom-advokaatstraat-74-b",

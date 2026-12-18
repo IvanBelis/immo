@@ -32,7 +32,6 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 | **Puurs / Breendonk** (Puurs-Sint-Amands) | 2870 | Zuidwest |
 | **Hemiksem** | 2620 | Noordwest |
 | **Kontich / Waarloos** | 2550 | Noordoost |
-| **Heffen / Hombeek / Mechelen-Noord** | 2800 / 2801 | Zuidoost |
 | **Kapelle-op-den-Bos** | 1880 | Zuid |
 | **Londerzeel** | 1840 | Zuidwest |
 | **Bornem / Hingene** | 2880 | West |
