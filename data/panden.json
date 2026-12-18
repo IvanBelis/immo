@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:43:00+01:00",
+  "updated_at": "2026-12-18T18:13:00+01:00",
   "runs": [
     {
       "run_id": "2026-12-18-nulmeting",
@@ -18,8 +18,8 @@
       "summary": {
         "raw_listings_scanned": 818,
         "deduplicated_clusters": 452,
-        "topkandidaten_new": 43,
-        "licht_afwijkend_new": 13,
+        "topkandidaten_new": 33,
+        "licht_afwijkend_new": 23,
         "archived_rejected": 7,
         "biddit_active_matches": 0
       }
@@ -287,81 +287,6 @@
       "ranking_score": 168
     },
     {
-      "id": "boom-kapelstraat-65",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 0.5,
-      "address": "Kapelstraat 65, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning",
-      "price_eur": 369000,
-      "previous_price_eur": 389000,
-      "price_drop_eur": 20000,
-      "vat_regime": "2% registratierechten (KI €1.011)",
-      "price_history": [
-        {
-          "date": "2026-11-12",
-          "price": 389000,
-          "note": "Oorspronkelijke vraagprijs"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 369000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": 198,
-      "bedrooms": 3,
-      "living_area_m2": 199,
-      "outdoor_space": "Tuin / terras",
-      "construction_year": 1980,
-      "elevator": null,
-      "parking": "Garage / parkeergelegenheid",
-      "availability": "Vrij bij akte",
-      "listed_duration": "1 dag",
-      "first_published_estimate": "2026-11-12",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat vlak bij park en centrum Boom.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Recente prijsdaling van €389.000 naar €369.000 (-€20.000)!",
-        "Bouwjaar 1980, EPC B (198 kWh/m²), 199 m² bewoonbaar"
-      ],
-      "agency": "deboerenpartners.be",
-      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/64599095-5eda-49f0-b928-36edeecb14df-2560.jpg",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+65%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0861309,4.3727523",
-      "coordinates": {
-        "lat": 51.086131,
-        "lng": 4.372752
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/da80571c-f7e1-3b12-8398-6d806d65144c"
-        },
-        {
-          "channel": "Immoscoop",
-          "url": "https://www.immoscoop.be/te-koop/2850-boom/1SDO9"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LT1H4"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/kapelstraat-65-2850-boom/1981736?l=1320221525"
-        }
-      ],
-      "ranking_score": 166
-    },
-    {
       "id": "boom-colonel-silvertopstraat-33-03",
       "status": "actief",
       "category": "topkandidaat",
@@ -427,69 +352,6 @@
         }
       ],
       "ranking_score": 160
-    },
-    {
-      "id": "boom-kapelstraat-47",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 1.0,
-      "address": "Kapelstraat 47, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning (gesloten bebouwing)",
-      "price_eur": 329000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten (KI €480)",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 329000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "A",
-      "epc_kwh_m2": 63,
-      "bedrooms": 3,
-      "living_area_m2": 140,
-      "outdoor_space": "Terras en stadstuin (perceel 191 m²)",
-      "construction_year": 1918,
-      "elevator": null,
-      "parking": "Inpandige garage inbegrepen",
-      "availability": "Vrij bij akte",
-      "listed_duration": "1 week",
-      "first_published_estimate": null,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat in Boom-centrum nabij het park en winkels.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "EPC A (63 kWh/m²) met 4.920 Wp zonnepanelen & thuisbatterij!",
-        "Eigen garage + tuin + 3 slaapkamers voor €329.000",
-        "Conforme elektriciteit"
-      ],
-      "agency": "AC Vastgoed",
-      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/f57639c8-3882-48c0-be4f-cc1434aec85b-2560.jpg",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+47%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+47%2C+2850+Boom%2C+Belgi%C3%AB&layer=c",
-      "coordinates": {
-        "lat": 51.0875,
-        "lng": 4.3665
-      },
-      "sources": [
-        {
-          "channel": "Immoscoop",
-          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S6ZQ"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/kapelstraat-47-2850-boom/1981762?l=1252135054"
-        }
-      ],
-      "ranking_score": 159
     },
     {
       "id": "boom-leopoldstraat-17-021",
@@ -753,211 +615,6 @@
         }
       ],
       "ranking_score": 154
-    },
-    {
-      "id": "boom-voetballersstraat-33",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 1.0,
-      "address": "Voetballersstraat 33, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning",
-      "price_eur": 338000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten (KI €620)",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 338000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": 112,
-      "bedrooms": 4,
-      "living_area_m2": 150,
-      "outdoor_space": "Onderhoudsvriendelijke omheinde tuin met terras",
-      "construction_year": 1960,
-      "elevator": null,
-      "parking": "Vlotte straatparkeergelegenheid in rustige woonwijk",
-      "availability": "Overeen te komen",
-      "listed_duration": "1 week",
-      "first_published_estimate": null,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige lokale woonstraat in Boom zonder zwaar doorgaand verkeer.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Sterke EPC B (112 kWh/m²)",
-        "Open keuken met kookeiland + omheinde tuin",
-        "4 slaapkamers (150 m²) voor €338.000"
-      ],
-      "agency": "Home 4 You",
-      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/c40d669b-6581-4600-9763-55faed63e53c-2560.jpg",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Voetballersstraat+33%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Voetballersstraat+33%2C+2850+Boom%2C+Belgi%C3%AB&layer=c",
-      "coordinates": {
-        "lat": 51.0875,
-        "lng": 4.3665
-      },
-      "sources": [
-        {
-          "channel": "Immoscoop",
-          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S6XY"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LR5B7"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/voetballersstraat-33-2850-boom/1986497?l=1952120431"
-        }
-      ],
-      "ranking_score": 154
-    },
-    {
-      "id": "boom-kruiskenslei-28",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 1.5,
-      "address": "Kruiskenslei 28, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning",
-      "price_eur": 364000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 364000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": null,
-      "bedrooms": 3,
-      "living_area_m2": 125,
-      "outdoor_space": "Zuidwestgericht terras met pergola (2023) en tuin",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Optionele garagebox bij aan te kopen (€25.000 -> totaal €389.000 binnen plafond)",
-      "availability": "Vrij bij akte",
-      "listed_duration": "1 week",
-      "first_published_estimate": "2026-12-12",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Residentiële straat in Boom-Noord nabij gemeentepark.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "14 zonnepanelen + thuisbatterij + airco + thermodynamische boiler",
-        "Zuidwest-tuin met recent terras & pergola (2023)",
-        "Conforme elektriciteit & optionele garage (€25.000)"
-      ],
-      "agency": "immoconsult.be",
-      "image_url": "https://files.zimmo.be/backend-api/EMN0wW-RZ_fc-jXM7Saty6kVrvA=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b4b0d7e7-4bae-11e9-922b-005056b768a1/dealers/d1978f85-80cf-4f2f-9099-ac073a2bbf05/listings/5aaf06e8-8770-4aec-9b8c-1e7da4b47cd9/images/01a26567-39dd-7110-a925-5bb83a9c1c9e",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kruiskenslei+28%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.10117,4.365756",
-      "coordinates": {
-        "lat": 51.10117,
-        "lng": 4.365756
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/a4e32242-9555-397f-a9e0-4bdb2e3cd2c6"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LTNUY"
-        },
-        {
-          "channel": "Immovlan",
-          "url": "https://immovlan.be/nl/detail/huis/te-koop/2850/boom/rbx63369"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/kruiskenslei-28-2850-boom/1982982?l=1423337503"
-        }
-      ],
-      "ranking_score": 153
-    },
-    {
-      "id": "boom-noeveren-185",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 1.5,
-      "address": "Noeveren 185, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning",
-      "price_eur": 369000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 369000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": 180,
-      "bedrooms": 3,
-      "living_area_m2": 143,
-      "outdoor_space": "Zonnig terras",
-      "construction_year": 1958,
-      "elevator": null,
-      "parking": "Eigen garage inbegrepen",
-      "availability": "Vrij bij akte",
-      "listed_duration": "7 uur",
-      "first_published_estimate": "2026-11-22",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Karaktervolle, autoluwe wijk Noeveren langs het water tussen Boom en Niel.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Gerenoveerd in 2020 met EPC B (180 kWh/m²)",
-        "Eigen garage én zonnig terras",
-        "Pas vandaag online gekomen (7 uur te koop)"
-      ],
-      "agency": "kleyo.be",
-      "image_url": "https://listing-images.kleyo.be/live/_1920xAUTO_crop_center-center_none/477843/image-13-bzu7we.webp",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Noeveren+185%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0941677,4.3485182",
-      "coordinates": {
-        "lat": 51.094168,
-        "lng": 4.348518
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/b7fc28fe-6b27-3223-ba53-7b7c57785bf8"
-        },
-        {
-          "channel": "Immoweb",
-          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/boom/2850/22073564"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/noeveren-185-2850-boom/1984078?l=2070751843"
-        }
-      ],
-      "ranking_score": 153
     },
     {
       "id": "boom-wipplein-6-0003",
@@ -1422,77 +1079,6 @@
       "ranking_score": 148
     },
     {
-      "id": "boom-gendarmerielaan-10",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 1.3,
-      "address": "Gendarmerielaan 10, 2850 Boom",
-      "municipality": "Boom",
-      "postal_code": "2850",
-      "property_type": "Woning",
-      "price_eur": 339000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 339000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "C",
-      "epc_kwh_m2": 243,
-      "bedrooms": 3,
-      "living_area_m2": 115,
-      "outdoor_space": "Gezellige tuin met overdekt terras en fiets-achteruitweg",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Ruime parkeergelegenheid in doodlopende straat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "1 week",
-      "first_published_estimate": "2026-12-09",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Doodlopende woonstraat in Boom zonder doorgaand verkeer, vlak bij park en scholen.",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Doodlopende straat + tuin met achteruitweg voor fiets",
-        "Vernieuwd dak/ketel (2023) & ramen (2021), asbestveilig & conforme elektriciteit",
-        "3 slaapkamers en 2 badkamers"
-      ],
-      "agency": "immoconsult.be",
-      "image_url": "https://files.zimmo.be/backend-api/spVcugYrYaq2WM4kP8dyhfy4EUg=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b4b0d7e7-4bae-11e9-922b-005056b768a1/dealers/d1978f85-80cf-4f2f-9099-ac073a2bbf05/listings/6eac0023-20f6-41ba-af32-6dc9c58706c5/images/01a258ed-572e-76cb-a1d4-f78354db6a7d",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gendarmerielaan+10%2C+2850+Boom%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.09886,4.36574",
-      "coordinates": {
-        "lat": 51.09886,
-        "lng": 4.36574
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/37e806f5-3bd2-36b1-bdd6-73f1e97bfc35"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LT2EF"
-        },
-        {
-          "channel": "Immovlan",
-          "url": "https://immovlan.be/nl/detail/huis/te-koop/2850/boom/rbx60188"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/gendarmerielaan-10-2850-boom/1980268?l=692007171"
-        }
-      ],
-      "ranking_score": 148
-    },
-    {
       "id": "willebroek-august-van-landeghemstraat-78",
       "status": "actief",
       "category": "topkandidaat",
@@ -1697,78 +1283,6 @@
       "ranking_score": 144
     },
     {
-      "id": "niel-hellegat-48",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 2.2,
-      "address": "Hellegat 48, 2845 Niel",
-      "municipality": "Niel",
-      "postal_code": "2845",
-      "property_type": "Woning (rijwoning)",
-      "price_eur": 329000,
-      "previous_price_eur": 359000,
-      "price_drop_eur": 30000,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-10-11",
-          "price": 359000,
-          "note": "Oorspronkelijke vraagprijs"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 329000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": 193,
-      "bedrooms": 2,
-      "living_area_m2": 105,
-      "outdoor_space": "Tuin / terras nabij de Rupel en het bos",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Parkeergelegenheid in de straat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "1 week",
-      "first_published_estimate": "2026-10-11",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustig gelegen vlak aan de Rupel en natuurgebied Walenhoek tussen Boom en Niel (~2,5 km van Boom).",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Sterke prijsdaling van €359.000 naar €329.000 (-€30.000)!",
-        "EPC B (193 kWh/m²), 2 slaapkamers, 105 m²",
-        "Groene ligging vlak bij wandel- en fietsroutes langs de Rupel"
-      ],
-      "agency": "century21.be",
-      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/bf085185-e0b3-4e6a-a1fc-d83ef0264461-2560.jpg",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hellegat+48%2C+2845+Niel%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.097998,4.33941",
-      "coordinates": {
-        "lat": 51.097998,
-        "lng": 4.33941
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/395105e3-7381-37b0-bf7b-e32d56c80d5c"
-        },
-        {
-          "channel": "Immoscoop",
-          "url": "https://www.immoscoop.be/te-koop/2845-niel/1SA11"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/hellegat-48-2845-niel/2107539?l=1487676774"
-        }
-      ],
-      "ranking_score": 142
-    },
-    {
       "id": "ruisbroek-sint-katharinastraat-189-213",
       "status": "actief",
       "category": "topkandidaat",
@@ -1829,73 +1343,6 @@
         }
       ],
       "ranking_score": 136
-    },
-    {
-      "id": "rumst-pierstraat-131",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 2.9,
-      "address": "Pierstraat 131, 2840 Rumst (Reet/Rumst)",
-      "municipality": "Rumst",
-      "postal_code": "2840",
-      "property_type": "Woning",
-      "price_eur": 339000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 339000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "A",
-      "epc_kwh_m2": 96,
-      "bedrooms": 2,
-      "living_area_m2": 110,
-      "outdoor_space": "Tuin / terras",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Parkeermogelijkheid bij de woning",
-      "availability": "Vrij bij akte",
-      "listed_duration": "Zonet",
-      "first_published_estimate": "2026-11-30",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Verbindingswoonstraat tussen Reet en Rumst/Aartselaar op ~4 km van Boom (verkeersdrukte ter plaatse even checken).",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Uitstekend EPC A (96 kWh/m²)",
-        "Volledig uitgeruste compacte woning (110 m², 2 slpk) voor €339.000",
-        "Vandaag nieuw gepubliceerd!"
-      ],
-      "agency": "century21.be",
-      "image_url": "https://images.century21.be/eyJrZXkiOiJwcm9wZXJ0eS1hc3NldHMvUk1IZExhSUJlWFIwVU5SR0tvQlkvYjEzMTgwNjItMjlmNC00MjA5LTlmNzItZGZlOWFkZGI3MDM2LTIuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbCwicmVzaXplIjp7IndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwid2lkdGgiOjMxMCwiaGVpZ2h0IjoxNzd9fX0=",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pierstraat+131%2C+2840+Rumst+%28Reet%2FRumst%29%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.111447,4.38296",
-      "coordinates": {
-        "lat": 51.111447,
-        "lng": 4.38296
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/73befa6d-9a16-3342-a5c4-0e32b75cc092"
-        },
-        {
-          "channel": "Immoweb",
-          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/rumst/2840/22075006"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/pierstraat-131-2840-reet/2124353?l=803467578"
-        }
-      ],
-      "ranking_score": 135
     },
     {
       "id": "willebroek-scheldelaan-40-110",
@@ -2744,146 +2191,6 @@
       "ranking_score": 123
     },
     {
-      "id": "niel-eerste-meistraat-65",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 3.6,
-      "address": "Eerste Meistraat 65, 2845 Niel",
-      "municipality": "Niel",
-      "postal_code": "2845",
-      "property_type": "Woning",
-      "price_eur": 375000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 375000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "C",
-      "epc_kwh_m2": 210,
-      "bedrooms": 4,
-      "living_area_m2": 139,
-      "outdoor_space": "Ruime tuin (perceel 228 m²)",
-      "construction_year": 1958,
-      "elevator": null,
-      "parking": "Straatparkeren in rustige woonstraat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "2 weken",
-      "first_published_estimate": "2026-09-30",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat in Niel op wandelafstand van voorzieningen (~3,5 km van Boom).",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "EPC C (210 kWh/m² – dicht tegen label B)",
-        "Ruime tuin (perceel 228 m²) & 4 slaapkamers"
-      ],
-      "agency": "boonstravastgoed.be",
-      "image_url": "https://files.zimmo.be/backend-api/WdfH4qh7Sas0QUcNTzOy9uGG9yI=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b534db21-4bae-11e9-922b-005056b768a1/dealers/0bfbea99-af76-4e2a-a41d-7c93b5c3060a/listings/9516e424-57dd-4a28-b1b6-e4ede1821abe/images/01a22be4-3b75-78e9-8d30-24a3c85af30a",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eerste+Meistraat+65%2C+2845+Niel%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1142,4.3384",
-      "coordinates": {
-        "lat": 51.1142,
-        "lng": 4.3384
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/4486d585-2ffe-3489-a7d0-88ee4ecc1e46"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/niel-2845/te-koop/huis/LS4NJ"
-        },
-        {
-          "channel": "Immovlan",
-          "url": "https://immovlan.be/nl/detail/huis/te-koop/2845/niel/rbx54313"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/eerste-meistraat-65-2845-niel/2107018?l=1820266308"
-        }
-      ],
-      "ranking_score": 123
-    },
-    {
-      "id": "schelle-ceulemansstraat-48",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
-      "zone": 1,
-      "distance_boom_km": 4.7,
-      "address": "Ceulemansstraat 48, 2627 Schelle",
-      "municipality": "Schelle",
-      "postal_code": "2627",
-      "property_type": "Woning",
-      "price_eur": 290000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 290000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "C",
-      "epc_kwh_m2": 228,
-      "bedrooms": 2,
-      "living_area_m2": 128,
-      "outdoor_space": "Aangename tuin",
-      "construction_year": null,
-      "elevator": null,
-      "parking": "Straatparkeren in rustige centrumstraat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "6 dagen",
-      "first_published_estimate": "2026-09-30",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat vlak bij het centrum en station van Schelle (~4,5 km van Boom).",
-      "deviation_reason": null,
-      "rejection_reason": null,
-      "highlights": [
-        "Volwaardige woning met tuin voor €290.000",
-        "EPC C (228 kWh/m²), 128 m² & 2 slaapkamers"
-      ],
-      "agency": "home4you.be",
-      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/179339a6-57ee-4ab9-a66d-015ebf2a6c05-2560.jpg",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ceulemansstraat+48%2C+2627+Schelle%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.12485,4.336243",
-      "coordinates": {
-        "lat": 51.12485,
-        "lng": 4.336243
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/2e0e5ebe-78a1-3e40-ac8c-515fc89bb18b"
-        },
-        {
-          "channel": "Immoscoop",
-          "url": "https://www.immoscoop.be/te-koop/2627-schelle/1SAL1"
-        },
-        {
-          "channel": "Zimmo",
-          "url": "https://www.zimmo.be/nl/schelle-2627/te-koop/huis/LS7HD"
-        },
-        {
-          "channel": "Realo",
-          "url": "https://www.realo.be/nl/ceulemansstraat-48-2627-schelle/2127099?l=1755898712"
-        }
-      ],
-      "ranking_score": 120
-    },
-    {
       "id": "boom-marcella-van-den-brilplein-8-011",
       "status": "actief",
       "category": "licht_afwijkend",
@@ -2945,6 +2252,81 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/marcella-van-den-brilplein-8-2850-boom/6448079?cl=932913221%2C664988791"
+        }
+      ],
+      "ranking_score": 121
+    },
+    {
+      "id": "boom-kapelstraat-65",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.5,
+      "address": "Kapelstraat 65, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 369000,
+      "previous_price_eur": 389000,
+      "price_drop_eur": 20000,
+      "vat_regime": "2% registratierechten (KI €1.011)",
+      "price_history": [
+        {
+          "date": "2026-11-12",
+          "price": 389000,
+          "note": "Oorspronkelijke vraagprijs"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 369000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 198,
+      "bedrooms": 3,
+      "living_area_m2": 199,
+      "outdoor_space": "Tuin / terras",
+      "construction_year": 1980,
+      "elevator": null,
+      "parking": "Garage / parkeergelegenheid",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 dag",
+      "first_published_estimate": "2026-11-12",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustige woonstraat vlak bij park en centrum Boom.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Recente prijsdaling van €389.000 naar €369.000 (-€20.000)!",
+        "Bouwjaar 1980, EPC B (198 kWh/m²), 199 m² bewoonbaar"
+      ],
+      "agency": "deboerenpartners.be",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/64599095-5eda-49f0-b928-36edeecb14df-2560.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+65%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0861309,4.3727523",
+      "coordinates": {
+        "lat": 51.086131,
+        "lng": 4.372752
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/da80571c-f7e1-3b12-8398-6d806d65144c"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1SDO9"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LT1H4"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/kapelstraat-65-2850-boom/1981736?l=1320221525"
         }
       ],
       "ranking_score": 121
@@ -3015,6 +2397,417 @@
         }
       ],
       "ranking_score": 115
+    },
+    {
+      "id": "boom-kapelstraat-47",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1.0,
+      "address": "Kapelstraat 47, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning (gesloten bebouwing)",
+      "price_eur": 329000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten (KI €480)",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 329000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 63,
+      "bedrooms": 3,
+      "living_area_m2": 140,
+      "outdoor_space": "Terras en stadstuin (perceel 191 m²)",
+      "construction_year": 1918,
+      "elevator": null,
+      "parking": "Inpandige garage inbegrepen",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 week",
+      "first_published_estimate": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustige woonstraat in Boom-centrum nabij het park en winkels.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "EPC A (63 kWh/m²) met 4.920 Wp zonnepanelen & thuisbatterij!",
+        "Eigen garage + tuin + 3 slaapkamers voor €329.000",
+        "Conforme elektriciteit"
+      ],
+      "agency": "AC Vastgoed",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/f57639c8-3882-48c0-be4f-cc1434aec85b-2560.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+47%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat+47%2C+2850+Boom%2C+Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.0875,
+        "lng": 4.3665
+      },
+      "sources": [
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S6ZQ"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/kapelstraat-47-2850-boom/1981762?l=1252135054"
+        }
+      ],
+      "ranking_score": 114
+    },
+    {
+      "id": "boom-voetballersstraat-33",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1.0,
+      "address": "Voetballersstraat 33, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 338000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten (KI €620)",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 338000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 112,
+      "bedrooms": 4,
+      "living_area_m2": 150,
+      "outdoor_space": "Onderhoudsvriendelijke omheinde tuin met terras",
+      "construction_year": 1960,
+      "elevator": null,
+      "parking": "Vlotte straatparkeergelegenheid in rustige woonwijk",
+      "availability": "Overeen te komen",
+      "listed_duration": "1 week",
+      "first_published_estimate": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustige lokale woonstraat in Boom zonder zwaar doorgaand verkeer.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Sterke EPC B (112 kWh/m²)",
+        "Open keuken met kookeiland + omheinde tuin",
+        "4 slaapkamers (150 m²) voor €338.000"
+      ],
+      "agency": "Home 4 You",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/c40d669b-6581-4600-9763-55faed63e53c-2560.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Voetballersstraat+33%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Voetballersstraat+33%2C+2850+Boom%2C+Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.0875,
+        "lng": 4.3665
+      },
+      "sources": [
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S6XY"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LR5B7"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/voetballersstraat-33-2850-boom/1986497?l=1952120431"
+        }
+      ],
+      "ranking_score": 109
+    },
+    {
+      "id": "boom-kruiskenslei-28",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1.5,
+      "address": "Kruiskenslei 28, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 364000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 364000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": null,
+      "bedrooms": 3,
+      "living_area_m2": 125,
+      "outdoor_space": "Zuidwestgericht terras met pergola (2023) en tuin",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Optionele garagebox bij aan te kopen (€25.000 -> totaal €389.000 binnen plafond)",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 week",
+      "first_published_estimate": "2026-12-12",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Residentiële straat in Boom-Noord nabij gemeentepark.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "14 zonnepanelen + thuisbatterij + airco + thermodynamische boiler",
+        "Zuidwest-tuin met recent terras & pergola (2023)",
+        "Conforme elektriciteit & optionele garage (€25.000)"
+      ],
+      "agency": "immoconsult.be",
+      "image_url": "https://files.zimmo.be/backend-api/EMN0wW-RZ_fc-jXM7Saty6kVrvA=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b4b0d7e7-4bae-11e9-922b-005056b768a1/dealers/d1978f85-80cf-4f2f-9099-ac073a2bbf05/listings/5aaf06e8-8770-4aec-9b8c-1e7da4b47cd9/images/01a26567-39dd-7110-a925-5bb83a9c1c9e",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kruiskenslei+28%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.10117,4.365756",
+      "coordinates": {
+        "lat": 51.10117,
+        "lng": 4.365756
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/a4e32242-9555-397f-a9e0-4bdb2e3cd2c6"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LTNUY"
+        },
+        {
+          "channel": "Immovlan",
+          "url": "https://immovlan.be/nl/detail/huis/te-koop/2850/boom/rbx63369"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/kruiskenslei-28-2850-boom/1982982?l=1423337503"
+        }
+      ],
+      "ranking_score": 108
+    },
+    {
+      "id": "boom-noeveren-185",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1.5,
+      "address": "Noeveren 185, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 369000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 369000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 180,
+      "bedrooms": 3,
+      "living_area_m2": 143,
+      "outdoor_space": "Zonnig terras",
+      "construction_year": 1958,
+      "elevator": null,
+      "parking": "Eigen garage inbegrepen",
+      "availability": "Vrij bij akte",
+      "listed_duration": "7 uur",
+      "first_published_estimate": "2026-11-22",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Karaktervolle, autoluwe wijk Noeveren langs het water tussen Boom en Niel.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Gerenoveerd in 2020 met EPC B (180 kWh/m²)",
+        "Eigen garage én zonnig terras",
+        "Pas vandaag online gekomen (7 uur te koop)"
+      ],
+      "agency": "kleyo.be",
+      "image_url": "https://listing-images.kleyo.be/live/_1920xAUTO_crop_center-center_none/477843/image-13-bzu7we.webp",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Noeveren+185%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0941677,4.3485182",
+      "coordinates": {
+        "lat": 51.094168,
+        "lng": 4.348518
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/b7fc28fe-6b27-3223-ba53-7b7c57785bf8"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/boom/2850/22073564"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/noeveren-185-2850-boom/1984078?l=2070751843"
+        }
+      ],
+      "ranking_score": 108
+    },
+    {
+      "id": "boom-gendarmerielaan-10",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1.3,
+      "address": "Gendarmerielaan 10, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 339000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 339000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 243,
+      "bedrooms": 3,
+      "living_area_m2": 115,
+      "outdoor_space": "Gezellige tuin met overdekt terras en fiets-achteruitweg",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Ruime parkeergelegenheid in doodlopende straat",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 week",
+      "first_published_estimate": "2026-12-09",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Doodlopende woonstraat in Boom zonder doorgaand verkeer, vlak bij park en scholen.",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Doodlopende straat + tuin met achteruitweg voor fiets",
+        "Vernieuwd dak/ketel (2023) & ramen (2021), asbestveilig & conforme elektriciteit",
+        "3 slaapkamers en 2 badkamers"
+      ],
+      "agency": "immoconsult.be",
+      "image_url": "https://files.zimmo.be/backend-api/spVcugYrYaq2WM4kP8dyhfy4EUg=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b4b0d7e7-4bae-11e9-922b-005056b768a1/dealers/d1978f85-80cf-4f2f-9099-ac073a2bbf05/listings/6eac0023-20f6-41ba-af32-6dc9c58706c5/images/01a258ed-572e-76cb-a1d4-f78354db6a7d",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Gendarmerielaan+10%2C+2850+Boom%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.09886,4.36574",
+      "coordinates": {
+        "lat": 51.09886,
+        "lng": 4.36574
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/37e806f5-3bd2-36b1-bdd6-73f1e97bfc35"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/huis/LT2EF"
+        },
+        {
+          "channel": "Immovlan",
+          "url": "https://immovlan.be/nl/detail/huis/te-koop/2850/boom/rbx60188"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/gendarmerielaan-10-2850-boom/1980268?l=692007171"
+        }
+      ],
+      "ranking_score": 103
+    },
+    {
+      "id": "niel-hellegat-48",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.2,
+      "address": "Hellegat 48, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Woning (rijwoning)",
+      "price_eur": 329000,
+      "previous_price_eur": 359000,
+      "price_drop_eur": 30000,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-10-11",
+          "price": 359000,
+          "note": "Oorspronkelijke vraagprijs"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 329000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 193,
+      "bedrooms": 2,
+      "living_area_m2": 105,
+      "outdoor_space": "Tuin / terras nabij de Rupel en het bos",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Parkeergelegenheid in de straat",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 week",
+      "first_published_estimate": "2026-10-11",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustig gelegen vlak aan de Rupel en natuurgebied Walenhoek tussen Boom en Niel (~2,5 km van Boom).",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Sterke prijsdaling van €359.000 naar €329.000 (-€30.000)!",
+        "EPC B (193 kWh/m²), 2 slaapkamers, 105 m²",
+        "Groene ligging vlak bij wandel- en fietsroutes langs de Rupel"
+      ],
+      "agency": "century21.be",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/bf085185-e0b3-4e6a-a1fc-d83ef0264461-2560.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hellegat+48%2C+2845+Niel%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.097998,4.33941",
+      "coordinates": {
+        "lat": 51.097998,
+        "lng": 4.33941
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/395105e3-7381-37b0-bf7b-e32d56c80d5c"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2845-niel/1SA11"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/hellegat-48-2845-niel/2107539?l=1487676774"
+        }
+      ],
+      "ranking_score": 97
     },
     {
       "id": "boom-frans-de-schutterlaan-25-5",
@@ -3208,6 +3001,73 @@
       "ranking_score": 90
     },
     {
+      "id": "rumst-pierstraat-131",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.9,
+      "address": "Pierstraat 131, 2840 Rumst (Reet/Rumst)",
+      "municipality": "Rumst",
+      "postal_code": "2840",
+      "property_type": "Woning",
+      "price_eur": 339000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 339000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 96,
+      "bedrooms": 2,
+      "living_area_m2": 110,
+      "outdoor_space": "Tuin / terras",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Parkeermogelijkheid bij de woning",
+      "availability": "Vrij bij akte",
+      "listed_duration": "Zonet",
+      "first_published_estimate": "2026-11-30",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Verbindingswoonstraat tussen Reet en Rumst/Aartselaar op ~4 km van Boom (verkeersdrukte ter plaatse even checken).",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Uitstekend EPC A (96 kWh/m²)",
+        "Volledig uitgeruste compacte woning (110 m², 2 slpk) voor €339.000",
+        "Vandaag nieuw gepubliceerd!"
+      ],
+      "agency": "century21.be",
+      "image_url": "https://images.century21.be/eyJrZXkiOiJwcm9wZXJ0eS1hc3NldHMvUk1IZExhSUJlWFIwVU5SR0tvQlkvYjEzMTgwNjItMjlmNC00MjA5LTlmNzItZGZlOWFkZGI3MDM2LTIuanBnIiwiZWRpdHMiOnsid2VicCI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbCwicmVzaXplIjp7IndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwid2lkdGgiOjMxMCwiaGVpZ2h0IjoxNzd9fX0=",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pierstraat+131%2C+2840+Rumst+%28Reet%2FRumst%29%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.111447,4.38296",
+      "coordinates": {
+        "lat": 51.111447,
+        "lng": 4.38296
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/73befa6d-9a16-3342-a5c4-0e32b75cc092"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/rumst/2840/22075006"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/pierstraat-131-2840-reet/2124353?l=803467578"
+        }
+      ],
+      "ranking_score": 90
+    },
+    {
       "id": "hemiksem-scheldeoever-15",
       "status": "actief",
       "category": "licht_afwijkend",
@@ -3321,6 +3181,146 @@
         }
       ],
       "ranking_score": 85
+    },
+    {
+      "id": "niel-eerste-meistraat-65",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 3.6,
+      "address": "Eerste Meistraat 65, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Woning",
+      "price_eur": 375000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 375000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 210,
+      "bedrooms": 4,
+      "living_area_m2": 139,
+      "outdoor_space": "Ruime tuin (perceel 228 m²)",
+      "construction_year": 1958,
+      "elevator": null,
+      "parking": "Straatparkeren in rustige woonstraat",
+      "availability": "Vrij bij akte",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-09-30",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustige woonstraat in Niel op wandelafstand van voorzieningen (~3,5 km van Boom).",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "EPC C (210 kWh/m² – dicht tegen label B)",
+        "Ruime tuin (perceel 228 m²) & 4 slaapkamers"
+      ],
+      "agency": "boonstravastgoed.be",
+      "image_url": "https://files.zimmo.be/backend-api/WdfH4qh7Sas0QUcNTzOy9uGG9yI=/828x618/filters:image-format(pjpg)/-/real-estate/customers/b534db21-4bae-11e9-922b-005056b768a1/dealers/0bfbea99-af76-4e2a-a41d-7c93b5c3060a/listings/9516e424-57dd-4a28-b1b6-e4ede1821abe/images/01a22be4-3b75-78e9-8d30-24a3c85af30a",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eerste+Meistraat+65%2C+2845+Niel%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1142,4.3384",
+      "coordinates": {
+        "lat": 51.1142,
+        "lng": 4.3384
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/4486d585-2ffe-3489-a7d0-88ee4ecc1e46"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/niel-2845/te-koop/huis/LS4NJ"
+        },
+        {
+          "channel": "Immovlan",
+          "url": "https://immovlan.be/nl/detail/huis/te-koop/2845/niel/rbx54313"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/eerste-meistraat-65-2845-niel/2107018?l=1820266308"
+        }
+      ],
+      "ranking_score": 78
+    },
+    {
+      "id": "schelle-ceulemansstraat-48",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 4.7,
+      "address": "Ceulemansstraat 48, 2627 Schelle",
+      "municipality": "Schelle",
+      "postal_code": "2627",
+      "property_type": "Woning",
+      "price_eur": 290000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-18",
+          "price": 290000,
+          "note": "Nulmeting zoekrun 18/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 228,
+      "bedrooms": 2,
+      "living_area_m2": 128,
+      "outdoor_space": "Aangename tuin",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Straatparkeren in rustige centrumstraat",
+      "availability": "Vrij bij akte",
+      "listed_duration": "6 dagen",
+      "first_published_estimate": "2026-09-30",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "location_assessment": "Rustige woonstraat vlak bij het centrum en station van Schelle (~4,5 km van Boom).",
+      "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Volwaardige woning met tuin voor €290.000",
+        "EPC C (228 kWh/m²), 128 m² & 2 slaapkamers"
+      ],
+      "agency": "home4you.be",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/179339a6-57ee-4ab9-a66d-015ebf2a6c05-2560.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ceulemansstraat+48%2C+2627+Schelle%2C+Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.12485,4.336243",
+      "coordinates": {
+        "lat": 51.12485,
+        "lng": 4.336243
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/2e0e5ebe-78a1-3e40-ac8c-515fc89bb18b"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2627-schelle/1SAL1"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/schelle-2627/te-koop/huis/LS7HD"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/ceulemansstraat-48-2627-schelle/2127099?l=1755898712"
+        }
+      ],
+      "ranking_score": 75
     },
     {
       "id": "hemiksem-emiel-creadolaan-45-4",
@@ -3643,7 +3643,7 @@
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18",
       "location_assessment": "Rustige woonstraat in Niel (~3,6 km van Boom).",
-      "deviation_reason": "Zone 1 met EPC D (360 kWh/m² – géén renovatieplicht)",
+      "deviation_reason": "Woning + Zone 1 met EPC D (360 kWh/m² – géén renovatieplicht)",
       "rejection_reason": null,
       "highlights": [
         "Betaalbare gezinswoning (€278.000) met 3 slaapkamers (140 m²)",

@@ -42,7 +42,7 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 ## Pandcriteria & Classificatie
 
 ### Kernvereisten
-- **Type pand:** Appartement of kleine woning (instapklaar)
+- **Type pand:** Appartement (voorkeur – komt in aanmerking als Topkandidaat) of kleine woning (komt onder *lichtjes afwijkend*), instapklaar
 - **Transactie:** Koop
 - **Budget & Prijsplafond 
      - richt budget; ~€200.000 – €400.000 all-in na kosten/bieden
@@ -62,9 +62,9 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 
 ### Indelingsregels
 1. **Topkandidaat (*voldoet aan alle criteria*):**
-   - **Zone 1 (< 5 km)** + **rustige straat** + **instapklaar** + **EPC A, B of C** + **min. 1 aparte slaapkamer** + **binnen budget** (≤ €400.000 bestaande bouw / ≤ ~€330.000 excl. BTW nieuwbouw). *Oudere bouw of ontbreken van een terras sluit een pand dus niet uit als Topkandidaat zolang het instapklaar is en EPC A/B/C haalt.*
+   - **Enkel appartement / duplex** (géén huizen) in **Zone 1 (< 5 km)** + **rustige straat** + **instapklaar** + **EPC A, B of C** + **min. 1 aparte slaapkamer** + **binnen budget** (≤ €400.000 bestaande bouw / ≤ ~€330.000 excl. BTW nieuwbouw). *Oudere bouw of ontbreken van een terras sluit een appartement dus niet uit als Topkandidaat zolang het instapklaar is en EPC A/B/C haalt.*
 2. **Lichtjes afwijkende kandidaat:**
-   - Sterke kandidaat in **Zone 2 (5 – 10 km)** (met rustige ligging en EPC A/B/C), óf een goed pand in **Zone 1** met **EPC D** (geen renovatieplicht) of een kleine randafwijking.
+   - Instapklare **woning / huis** in Zone 1, sterke kandidaat in **Zone 2 (5 – 10 km)** (met rustige ligging en EPC A/B/C), óf een goed appartement in **Zone 1** met **EPC D** (geen renovatieplicht) of een kleine randafwijking.
 3. **Harde uitsluitingen (*niet opnemen*):**
    - **EPC E of F** (Vlaamse renovatieplicht) of te renoveren opknapper/bouwval
    - Ligging pal aan **drukke steenwegen, gewestwegen of invalswegen** (zoals A12, N177 Antwerpsestraat/Boomsesteenweg, N16) of duidelijke geluidsoverlast
@@ -104,7 +104,7 @@ Bij **elke zoekrun** worden actief **alle 7 zoekkanalen** geraadpleegd en onderl
 
 - **Uitvoering:** Voorlopig draaien zoekruns **on-demand** vanuit de chat, waarbij meteen alle secties van het rapport worden bijgewerkt. *(Richtlijn voor eventuele latere automatisering: nieuwe Topkandidaten meteen melden, nieuwe licht afwijkende kandidaten wekelijks bundelen.)*
 - **Centrale HTML-pagina (`public/index.html`):**
-  - Eén vast, **volledig zelfstandig (single-file) HTML-bestand** (`public/index.html`) met moderne, grafisch verzorgde layout, interactieve filters/sortering (zone, prijs, EPC, slaapkamers) en zonder afhankelijkheid van losse lokale CSS- of fotomappen.
+  - Eén vast, **volledig zelfstandig (single-file) HTML-bestand** (`public/index.html`) met moderne, grafisch verzorgde layout, inklapbare interactieve filters/sortering (standaard ingeklapt op mobiel) en zonder afhankelijkheid van losse lokale CSS- of fotomappen.
   - Bovenaan staat altijd duidelijk de **datum en tijd van laatste bijwerking**.
   - **Sectie-opbouw van boven naar onder:**
     1. **Nieuwste Topkandidaten** (voldoen aan alle criteria – Zone 1)
