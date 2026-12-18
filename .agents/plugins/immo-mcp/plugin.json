@@ -1,0 +1,12 @@
+{
+  "name": "immo-mcp",
+  "displayName": "Immo Zoekintegratie (Imino & Apify)",
+  "version": "1.0.0",
+  "description": "Project-specifieke MCP-integratie met Imino (Belgische immokantoren) en Apify (Immoweb scrapers) voor de vastgoedzoektocht rond Boom.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Zoek via Imino naar appartementen en kleine woningen te koop in Boom en straal < 5 km tussen 250.000 en 400.000 euro",
+    "Zoek via Imino naar opties op 5 tot 10 km van Boom met minstens 2 slaapkamers en EPC A, B of C",
+    "Haal via Apify recente Immoweb-zoekresultaten op voor regio Boom (2850)"
+  ]
+}

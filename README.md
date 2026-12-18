@@ -46,8 +46,9 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 ### Kernvereisten
 - **Type pand:** Appartement of kleine woning (instapklaar)
 - **Transactie:** Koop
-- **Budget & Prijsplafond (streefbudget ~€375.000 – €400.000 all-in na kosten/bieden):**
-  - **Bestaande bouw (2% registratierechten):** Richtbudget **€250.000 – €400.000 vraagprijs** (tot €400.000 is aanvaardbaar omdat er bij panden die al langer te koop staan onderhandelingsruimte is voor een lager bod). *Let op: verplichte bij-aan-te-kopen garage/staanplaats telt mee in dit plafond.*
+- **Budget & Prijsplafond 
+     - richt budget; ~€200.000 – €400.000 all-in na kosten/bieden
+     - Tot €400.000 is aanvaardbaar omdat er bij panden die al langer te koop staan onderhandelingsruimte is voor een lager bod. *Let op: verplichte bij-aan-te-kopen garage/staanplaats telt mee in dit plafond.*
   - **Nieuwbouw (21% BTW, vaste prijzen zonder onderhandelingsmarge):** Maximaal **~€330.000 excl. BTW** (incl. eventuele verplichte staanplaats/berging), zodat de totaalkost binnen het all-in eindbudget blijft.
 - **Slaapkamers:** Minimaal **1 aparte slaapkamer** (2+ slaapkamers is een duidelijk pluspunt)
 - **Energie (EPC):** Label **A, B of C** voor Topkandidaten (geen renovatieplicht); **EPC D** kan enkel onder *lichtjes afwijkend*
