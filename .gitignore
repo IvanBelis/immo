@@ -1,0 +1,2 @@
+# Bescherm persoonlijke API-tokens in de lokale MCP-configuratie
+.agents/plugins/immo-mcp/mcp_config.json
