@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T17:40:00+01:00",
+  "updated_at": "2026-12-18T17:43:00+01:00",
   "runs": [
     {
       "run_id": "2026-12-18-nulmeting",
@@ -19,7 +19,7 @@
         "raw_listings_scanned": 818,
         "deduplicated_clusters": 452,
         "topkandidaten_new": 43,
-        "licht_afwijkend_new": 15,
+        "licht_afwijkend_new": 13,
         "archived_rejected": 7,
         "biddit_active_matches": 0
       }
@@ -3017,73 +3017,6 @@
       "ranking_score": 115
     },
     {
-      "id": "bornem-weertstraat-3-202",
-      "status": "actief",
-      "category": "licht_afwijkend",
-      "is_new_in_run": true,
-      "zone": 2,
-      "distance_boom_km": 12.0,
-      "address": "Weertstraat 3 bus 202, 2880 Bornem (Mariekerke)",
-      "municipality": "Bornem",
-      "postal_code": "2880",
-      "property_type": "Duplexappartement",
-      "price_eur": 319000,
-      "previous_price_eur": 329000,
-      "price_drop_eur": 10000,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-09-16",
-          "price": 329000,
-          "note": "Oorspronkelijke vraagprijs"
-        },
-        {
-          "date": "2026-12-18",
-          "price": 319000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "A",
-      "epc_kwh_m2": 83,
-      "bedrooms": 2,
-      "living_area_m2": 129,
-      "outdoor_space": "Terras nabij de Scheldedijk",
-      "construction_year": 2019,
-      "elevator": true,
-      "parking": "Parkeermogelijkheid",
-      "availability": "Vrij bij akte (sinds sept. 2026 online)",
-      "listed_duration": "Sinds 2026-09-16",
-      "first_published_estimate": "2026-09-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige dorpsligging nabij de Scheldedijk in Bornem/Mariekerke.",
-      "deviation_reason": "Zone 2 (~9,8 km van Boom)",
-      "rejection_reason": null,
-      "highlights": [
-        "Prijsdaling van €329.000 naar €319.000 (-€10.000)!",
-        "Bouwjaar 2019, EPC A (83 kWh/m²), 129 m², al 3 maanden te koop"
-      ],
-      "agency": "delandtsheervastgoed.be",
-      "image_url": "https://thumbs.zabun.be/DikmRSj9R25d3zJjLrwrJwxdPk8=/600x400/filters:image-format(pjpg)/4600/7690f1f90e4a1ae4f25585522df6fcd5bba08f3aec0389328a42afa362573b69.jpg/Foobar",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Weertstraat+3+bus+202%2C+2880+Bornem+%28Mariekerke%29%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0605235,4.2007578",
-      "coordinates": {
-        "lat": 51.060524,
-        "lng": 4.200758
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/50f8e1f9-5896-35be-8f08-beb120143cc7"
-        },
-        {
-          "channel": "Immoweb",
-          "url": "https://www.immoweb.be/nl/zoekertje/duplex/te-koop/bornem/2880/21846206"
-        }
-      ],
-      "ranking_score": 100
-    },
-    {
       "id": "boom-frans-de-schutterlaan-25-5",
       "status": "actief",
       "category": "licht_afwijkend",
@@ -3331,64 +3264,6 @@
         }
       ],
       "ranking_score": 90
-    },
-    {
-      "id": "bornem-nieuwe-kouterstraat-51",
-      "status": "actief",
-      "category": "licht_afwijkend",
-      "is_new_in_run": true,
-      "zone": 2,
-      "distance_boom_km": 9.0,
-      "address": "Nieuwe Kouterstraat 51, 2880 Bornem",
-      "municipality": "Bornem",
-      "postal_code": "2880",
-      "property_type": "Appartement",
-      "price_eur": 235000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
-      "vat_regime": "2% registratierechten",
-      "price_history": [
-        {
-          "date": "2026-12-18",
-          "price": 235000,
-          "note": "Nulmeting zoekrun 18/12/2026"
-        }
-      ],
-      "epc_label": "B",
-      "epc_kwh_m2": 110,
-      "bedrooms": 2,
-      "living_area_m2": 68,
-      "outdoor_space": "Terras",
-      "construction_year": 2016,
-      "elevator": null,
-      "parking": "Parkeergelegenheid in rustige straat",
-      "availability": "Vrij bij akte",
-      "listed_duration": "Sinds 2026-12-14",
-      "first_published_estimate": "2026-12-14",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "location_assessment": "Rustige woonstraat in Bornem (~9,2 km van Boom).",
-      "deviation_reason": "Zone 2 (~9,2 km ten westen van Boom)",
-      "rejection_reason": null,
-      "highlights": [
-        "Zeer scherp geprijsd (€235.000) voor bouwjaar 2016!",
-        "EPC B (110 kWh/m²) & 2 slaapkamers"
-      ],
-      "agency": "m3makelaars.be",
-      "image_url": "https://thumbs.zabun.be/8j4zIqZY0u_-pHA2cnvoDyzZ9mU=/600x400/filters:image-format(pjpg)/3352/71df07931af8c40c7eda670c05c7254ec2f9ea3108a13b72fcc82bff74a1e71e.jpg/Foobar",
-      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Nieuwe+Kouterstraat+51%2C+2880+Bornem%2C+Belgi%C3%AB",
-      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0978385,4.2380078",
-      "coordinates": {
-        "lat": 51.097839,
-        "lng": 4.238008
-      },
-      "sources": [
-        {
-          "channel": "Imino",
-          "url": "https://imino.be/nl/publication/13fab3c3-8940-3886-97f7-46e500fc0d12"
-        }
-      ],
-      "ranking_score": 85
     },
     {
       "id": "edegem-buizegemhof-6-0021",

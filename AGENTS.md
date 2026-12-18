@@ -10,7 +10,7 @@ Volg bij elke zoek- en rapportageopdracht in dit project strikt deze afspraken (
 
 2. **Zoekzones rond Boom:**
    - **Zone 1 (< 5 km – komt in aanmerking voor Topkandidaat):** `2850` (Boom), `2840` (Terhagen/Reet/Rumst), `2830` (Klein-Willebroek/Willebroek), `2845` (Niel), `2870` (Ruisbroek/Sauvegarde), `2627` (Schelle), `2630` (Aartselaar).
-   - **Zone 2 (5 – 10 km – komt bij 'Lichtjes afwijkend'):** `2830` (Blaasveld/Tisselt), `2870` (Puurs/Breendonk), `2620` (Hemiksem), `2550` (Kontich/Waarloos), `1880` (Kapelle-op-den-Bos), `1840` (Londerzeel), `2880` (Bornem/Hingene), `2650`/`2610`/`2660` (Edegem/Wilrijk/Hoboken), `2570` (Duffel). *(Mechelen `2800`/`2801` niet meenemen: te ver.)*
+   - **Zone 2 (5 – 10 km – komt bij 'Lichtjes afwijkend'):** `2830` (Blaasveld/Tisselt), `2870` (Puurs/Breendonk), `2620` (Hemiksem), `2550` (Kontich/Waarloos), `1880` (Kapelle-op-den-Bos), `1840` (Londerzeel), `2650`/`2610`/`2660` (Edegem/Wilrijk/Hoboken), `2570` (Duffel). *(Mechelen `2800`/`2801` en Bornem `2880` niet meenemen: te ver.)*
 
 3. **Criteria & Classificatie:**
    - **Budget (all-in streefbudget ~€375.000 – €400.000 na kosten/bieden):**

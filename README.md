@@ -34,7 +34,6 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 | **Kontich / Waarloos** | 2550 | Noordoost |
 | **Kapelle-op-den-Bos** | 1880 | Zuid |
 | **Londerzeel** | 1840 | Zuidwest |
-| **Bornem / Hingene** | 2880 | West |
 | **Edegem / Wilrijk / Hoboken** | 2650 / 2610 / 2660 | Noord |
 | **Duffel** | 2570 | Oost |
 
