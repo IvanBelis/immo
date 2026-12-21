@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T18:13:00+01:00",
+  "updated_at": "2026-12-21T12:46:00+01:00",
   "runs": [
     {
       "run_id": "2026-12-18-nulmeting",
@@ -23,6 +23,38 @@
         "archived_rejected": 7,
         "biddit_active_matches": 0
       }
+    },
+    {
+      "run_id": "2026-12-21-update-01",
+      "timestamp": "2026-12-21T11:28:00+01:00",
+      "type": "incremental_update",
+      "budget_range_eur": [
+        220000,
+        380000
+      ],
+      "channels_queried": [
+        "Imino MCP (lokale immokantoren – 577 app. + 107 woningen)",
+        "Apify MCP (Immoweb – 89 zoekertjes Zone 1)",
+        "Immoscoop (incl. Avant-Première / Immoscoop Only)",
+        "Biddit (notarissen – 1 assistentiewoning uitgesloten, 0 actieve matches)",
+        "Zimmo (Boom + 5 km straal)",
+        "Immovlan (Zone 1 nieuwste)",
+        "Realo (Boom regio)"
+      ],
+      "summary": {
+        "raw_listings_scanned": 902,
+        "existing_verified_active": 53,
+        "existing_marked_sold": 0,
+        "price_increases_detected": 1,
+        "price_drops_tracked_total": 5,
+        "topkandidaten_new": 15,
+        "licht_afwijkend_new": 6,
+        "archived_rejected_new": 2,
+        "biddit_active_matches": 0,
+        "archived_total": 19
+      },
+      "newbuild_max_excl_vat_eur": 315000,
+      "budget_adjusted_at": "2026-12-21T12:46:00+01:00"
     }
   ],
   "candidates": [
@@ -30,7 +62,7 @@
       "id": "boom-lamotlei-11-12",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.6,
       "address": "Lamotlei 11 bus 1.2, 2850 Boom",
@@ -60,7 +92,7 @@
       "listed_duration": "1 maand",
       "first_published_estimate": "2026-11-13",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in recente residentie nabij centrum en park van Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -101,9 +133,9 @@
       "id": "boom-marcella-van-den-brilplein-5",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Marcella Van den Brilplein 5, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -131,7 +163,7 @@
       "listed_duration": "1 maand",
       "first_published_estimate": "2026-10-30",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Autoluw, nieuw aangelegd plein ('ParkView') vlak bij De Schorre en de Rupeloever.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -168,9 +200,9 @@
       "id": "boom-groene-hofstraat-7-401",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Groene Hofstraat 7 bus 4.01, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -198,7 +230,7 @@
       "listed_duration": "Actief (geregistreerd op 18/12/2026)",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige moderne residentie ('The Mood') aan de Rupelkaai, op wandelafstand van De Schorre en centrum; geen doorgaand verkeer.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -227,7 +259,7 @@
       "id": "boom-colonel-silvertopstraat-29-01",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.5,
       "address": "Colonel Silvertopstraat 29 bus 01, 2850 Boom",
@@ -257,7 +289,7 @@
       "listed_duration": "Sinds 2026-12-02",
       "first_published_estimate": "2026-12-02",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Doodlopende, rustige straat aan het water op wandelafstand van station en centrum Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -282,6 +314,10 @@
         {
           "channel": "Zimmo",
           "url": "https://www.zimmo.be/nl/boom-2850/te-koop/appartement/LSP95"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S3K4"
         }
       ],
       "ranking_score": 168
@@ -290,7 +326,7 @@
       "id": "boom-colonel-silvertopstraat-33-03",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.5,
       "address": "Colonel Silvertopstraat 33 bus 0.3, 2850 Boom",
@@ -320,7 +356,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-11-23",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustig gelegen in doodlopende straat aan de Rupel, vlak bij station Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -355,11 +391,11 @@
     },
     {
       "id": "boom-leopoldstraat-17-021",
-      "status": "actief",
-      "category": "topkandidaat",
-      "is_new_in_run": true,
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Leopoldstraat 17 bus 02.1, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -387,10 +423,10 @@
       "listed_duration": "1 week",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrale centrumligging in Boom nabij De Schorre en Rupeldijk.",
       "deviation_reason": null,
-      "rejection_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€399.000) ligt boven €380.000.",
       "highlights": [
         "EPC A (94 kWh/m²), parketvloer & 12 m² westterras",
         "3 ruime slaapkamers (18, 11 & 10 m²) + lift",
@@ -412,6 +448,10 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/leopoldstraat-17-2850-boom/6234404?l=2105145347"
+        },
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/8a7ea264-53fe-3358-8f96-9ec50795a469"
         }
       ],
       "ranking_score": 159
@@ -420,7 +460,7 @@
       "id": "boom-heldenplaats-2-7",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.3,
       "address": "Heldenplaats 2 bus 7, 2850 Boom",
@@ -428,10 +468,15 @@
       "postal_code": "2850",
       "property_type": "Dakappartement",
       "price_eur": 260000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
+      "previous_price_eur": 269500,
+      "price_drop_eur": 9500,
       "vat_regime": "2% registratierechten",
       "price_history": [
+        {
+          "date": "2026-10-20",
+          "price": 269500,
+          "note": "Oorspronkelijke vraagprijs (Imino prijshistoriek)"
+        },
         {
           "date": "2026-12-18",
           "price": 260000,
@@ -450,11 +495,12 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-10-20",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Gelegen aan de Heldenplaats / Rupelkaai in Boom met vrij zicht over het water.",
       "deviation_reason": null,
       "rejection_reason": null,
       "highlights": [
+        "Prijsdaling van €269.500 naar €260.000 (-€9.500 sinds okt 2026)",
         "115 m² woonoppervlakte voor €260.000",
         "EPC B (194 kWh/m²) & mooi zicht op de Rupeldijk",
         "Let op: lift gaat tot 3de verdieping (appartement op 4de)"
@@ -491,7 +537,7 @@
       "id": "boom-velodroomstraat-127",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.9,
       "address": "Velodroomstraat 127, 2850 Boom",
@@ -521,7 +567,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-12-07",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Woonstraat nabij gemeentepark en sportvelden van Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -553,9 +599,9 @@
       "id": "boom-leopoldstraat-13-11",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Leopoldstraat 13 bus 11, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -578,12 +624,12 @@
       "outdoor_space": "Ruim westgericht dakterras",
       "construction_year": 1996,
       "elevator": true,
-      "parking": "Ondergrondse staanplaats verplicht mee aan te kopen (past ruim onder €400k plafond)",
+      "parking": "Ondergrondse staanplaats verplicht mee aan te kopen (past ruim onder €380k plafond)",
       "availability": "Vrij bij akte",
       "listed_duration": "1 week",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrale centrumstraat in Boom op wandelafstand van winkels, Rupelkaai en station.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -620,7 +666,7 @@
       "id": "boom-wipplein-6-0003",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.3,
       "address": "Wipplein 6 bus 0003, 2850 Boom",
@@ -650,7 +696,7 @@
       "listed_duration": "1 maand",
       "first_published_estimate": "2026-11-10",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustig plein in Boom zonder druk doorgaand verkeer.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -687,7 +733,7 @@
       "id": "terhagen-waterkant-22",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.8,
       "address": "Waterkant 22, 2840 Terhagen (Rumst)",
@@ -722,7 +768,7 @@
       "listed_duration": "1 maand",
       "first_published_estimate": "2026-11-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Autoluwe nieuwe woonwijk 'Waterkant' pal aan de Rupeldijk in Terhagen (~2 km van Boom!).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -759,7 +805,7 @@
       "id": "willebroek-appeldonkstraat-169-0102",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.1,
       "address": "Appeldonkstraat 169 bus 0102, 2830 Willebroek",
@@ -789,7 +835,7 @@
       "listed_duration": "1 maand",
       "first_published_estimate": "2026-10-28",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Woonstraat in Willebroek met snelle verbinding naar Boom (~3,6 km).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -825,7 +871,7 @@
       "id": "willebroek-august-van-landeghemstraat-132",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.4,
       "address": "August Van Landeghemstraat 132, 2830 Willebroek",
@@ -855,7 +901,7 @@
       "listed_duration": "4 dagen",
       "first_published_estimate": "2026-11-06",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrumstraat in Willebroek (~3,3 km van Boom), geen gewestweg.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -891,7 +937,7 @@
       "id": "willebroek-august-van-landeghemstraat-163",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.4,
       "address": "August Van Landeghemstraat 163, 2830 Willebroek",
@@ -921,7 +967,7 @@
       "listed_duration": "3 weken",
       "first_published_estimate": "2026-11-21",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrumstraat in Willebroek (~3,3 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -940,7 +986,7 @@
       "sources": [
         {
           "channel": "Imino",
-          "url": "https://imino.be/nl/publication/e96b30e7-69b5-3a17-a775-7e191e27cc9c"
+          "url": "https://imino.be/nl/publication/2e0bfd31-1014-3c62-8caa-2c1b67240360"
         },
         {
           "channel": "Zimmo",
@@ -961,7 +1007,7 @@
       "id": "rumst-nieuwstraat-133b",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.5,
       "address": "Nieuwstraat 133B, 2840 Rumst",
@@ -991,7 +1037,7 @@
       "listed_duration": "3 weken",
       "first_published_estimate": "2026-11-24",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Lokale woonstraat in Rumst/Terhagen op ~2,5–3 km van Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1024,7 +1070,7 @@
       "id": "ruisbroek-sint-katharinastraat-53-5",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.8,
       "address": "Sint-Katharinastraat 53 bus 5, 2870 Ruisbroek",
@@ -1054,7 +1100,7 @@
       "listed_duration": "Sinds 2026-12-04",
       "first_published_estimate": "2026-12-04",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Dorpsstraat in Ruisbroek nabij station (~4 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1082,7 +1128,7 @@
       "id": "willebroek-august-van-landeghemstraat-78",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.6,
       "address": "August Van Landeghemstraat 78 bus 0201, 2830 Willebroek",
@@ -1112,7 +1158,7 @@
       "listed_duration": "6 dagen",
       "first_published_estimate": "2026-12-12",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrumstraat in Willebroek (~3,4 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1156,7 +1202,7 @@
       "id": "willebroek-scheldelaan-40-305",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.5,
       "address": "Scheldelaan 40 bus 305, 2830 Willebroek",
@@ -1186,7 +1232,7 @@
       "listed_duration": "3 weken",
       "first_published_estimate": "2026-11-20",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige residentie 'De Schalk' in Willebroek (~3,2 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1219,7 +1265,7 @@
       "id": "boom-kortestraat-22",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 1.1,
       "address": "Kortestraat 22, 2850 Boom",
@@ -1249,7 +1295,7 @@
       "listed_duration": "2 weken",
       "first_published_estimate": "2026-11-28",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustig hoekgebouw met slechts 3 eenheden in korte woonstraat te Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1278,6 +1324,10 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/kortestraat-22-2850-boom/1982786?l=950369695"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1095R"
         }
       ],
       "ranking_score": 144
@@ -1286,7 +1336,7 @@
       "id": "ruisbroek-sint-katharinastraat-189-213",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.4,
       "address": "Sint-Katharinastraat 189 bus 2.13, 2870 Ruisbroek",
@@ -1316,7 +1366,7 @@
       "listed_duration": "Sinds 2026-11-20",
       "first_published_estimate": "2026-11-20",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Residentie 'Hof Ter Zielbeek' in Ruisbroek op fietsafstand van station (~3,9 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1340,6 +1390,10 @@
         {
           "channel": "Zimmo",
           "url": "https://www.zimmo.be/nl/ruisbroek-2870/te-koop/appartement/LSAXJ"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/puurs-sint-amands/2870/22002755"
         }
       ],
       "ranking_score": 136
@@ -1348,7 +1402,7 @@
       "id": "willebroek-scheldelaan-40-110",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.5,
       "address": "Scheldelaan 40 bus 110 (0104), 2830 Willebroek",
@@ -1378,7 +1432,7 @@
       "listed_duration": "2 weken",
       "first_published_estimate": "2026-10-30",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Verzorgde residentie uit 2011 in rustige straat te Willebroek (~3,2 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1418,16 +1472,16 @@
       "id": "willebroek-gaston-fromontstraat-14",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.7,
       "address": "Gaston Fromontstraat 14, 2830 Willebroek",
       "municipality": "Willebroek",
       "postal_code": "2830",
       "property_type": "Appartement",
-      "price_eur": 254000,
-      "previous_price_eur": 265000,
-      "price_drop_eur": 11000,
+      "price_eur": 265000,
+      "previous_price_eur": 254000,
+      "price_drop_eur": null,
       "vat_regime": "2% registratierechten",
       "price_history": [
         {
@@ -1439,6 +1493,11 @@
           "date": "2026-12-18",
           "price": 254000,
           "note": "Nulmeting zoekrun 18/12/2026"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 265000,
+          "note": "Prijsstijging (+€11.000) t.o.v. 18/12/2026 op Imino"
         }
       ],
       "epc_label": "B",
@@ -1453,7 +1512,7 @@
       "listed_duration": "2 weken",
       "first_published_estimate": "2026-11-10",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in Willebroek (~3,4 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1489,7 +1548,7 @@
       "id": "ruisbroek-sauvegardestraat-7-1",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.1,
       "address": "Sauvegardestraat 7 bus 1, 2870 Ruisbroek (Puurs-Sint-Amands)",
@@ -1519,7 +1578,7 @@
       "listed_duration": "Sinds 2026-12-14",
       "first_published_estimate": "2026-12-14",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige dorpsstraat tussen Sauvegarde en Ruisbroek (~3,8 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1551,7 +1610,7 @@
       "id": "willebroek-overwinningsstraat-70-202",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.3,
       "address": "Overwinningsstraat 70 bus 202, 2830 Willebroek",
@@ -1581,7 +1640,7 @@
       "listed_duration": "Sinds 2026-10-26",
       "first_published_estimate": "2026-10-26",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Lokale woonstraat in Willebroek (~3,3 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1605,6 +1664,10 @@
         {
           "channel": "Immoweb",
           "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/willebroek/2830/22044730"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2830-willebroek/1S69M"
         }
       ],
       "ranking_score": 129
@@ -1613,7 +1676,7 @@
       "id": "aartselaar-oudestraat-115-b",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 6.5,
       "address": "Oudestraat 115 bus B, 2630 Aartselaar",
@@ -1643,7 +1706,7 @@
       "listed_duration": "Sinds 2026-12-05",
       "first_published_estimate": "2026-12-05",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Groene woonstraat in Aartselaar (~4,8 km van Boom), ver weg van de A12.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1663,6 +1726,10 @@
         {
           "channel": "Imino",
           "url": "https://imino.be/nl/publication/32f25fed-5e22-34d9-be61-76d7f4d19a38"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2630-aartselaar/1S4TL"
         }
       ],
       "ranking_score": 128
@@ -1671,7 +1738,7 @@
       "id": "niel-blauwbrugstraat-133",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 4.1,
       "address": "Blauwbrugstraat 133, 2845 Niel",
@@ -1701,7 +1768,7 @@
       "listed_duration": "4 weken",
       "first_published_estimate": "2026-11-20",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Residentiële woonstraat in Niel (~3,5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1721,7 +1788,7 @@
       "sources": [
         {
           "channel": "Imino",
-          "url": "https://imino.be/nl/publication/9ead1024-5447-34b8-a660-edc073afd82c"
+          "url": "https://imino.be/nl/publication/745a8fe7-4f33-3ad6-94dd-50e4b87479f1"
         },
         {
           "channel": "Zimmo",
@@ -1734,6 +1801,10 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/blauwbrugstraat-133-2845-niel/2106327?l=301113689"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2845-niel/1G81N"
         }
       ],
       "ranking_score": 127
@@ -1742,9 +1813,9 @@
       "id": "rumst-philip-de-pillecijnlaan-5-5",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 4.0,
+      "distance_boom_km": 4,
       "address": "Philip de Pillecijnlaan 5 bus 5, 2840 Rumst",
       "municipality": "Rumst",
       "postal_code": "2840",
@@ -1772,7 +1843,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Zeer rustige, groene schrijverswijk in Rumst op ~4 km van Boom.",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1800,6 +1871,10 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/philip-de-pillecijnlaan-5-2840-reet/2124268?l=398766725"
+        },
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/2f3d0275-627a-3905-8461-3b6a12a52f6b"
         }
       ],
       "ranking_score": 127
@@ -1808,7 +1883,7 @@
       "id": "rumst-veerstraat-69-1",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 4.1,
       "address": "Veerstraat 69 bus 1, 2840 Rumst",
@@ -1838,7 +1913,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-12-07",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige straat nabij het water en park in Rumst (~4 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1874,7 +1949,7 @@
       "id": "schelle-laarhofstraat-80",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 4.5,
       "address": "Laarhofstraat 80, 2627 Schelle",
@@ -1904,7 +1979,7 @@
       "listed_duration": "3 dagen",
       "first_published_estimate": "2026-10-22",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige residentiële straat in Schelle (~4,5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -1944,7 +2019,7 @@
       "id": "schelle-de-keyserstraat-16-1",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 4.6,
       "address": "De Keyserstraat 16 bus 1, 2627 Schelle",
@@ -1974,7 +2049,7 @@
       "listed_duration": "2 maanden",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige centrumstraat in Schelle (~4,5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -2007,7 +2082,7 @@
       "id": "aartselaar-frederik-sheidlaan-33",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 5.1,
       "address": "Frederik Sheidlaan 33, 2630 Aartselaar",
@@ -2037,7 +2112,7 @@
       "listed_duration": "Sinds 2026-12-08",
       "first_published_estimate": "2026-12-08",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Residentiële woonstraat in Aartselaar (~5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -2069,7 +2144,7 @@
       "id": "aartselaar-beukenhoflaan-88",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 5.2,
       "address": "Beukenhoflaan 88, 2630 Aartselaar",
@@ -2099,7 +2174,7 @@
       "listed_duration": "Sinds 2026-11-04",
       "first_published_estimate": "2026-11-04",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Zeer rustige woonwijk Beukenhoflaan in Aartselaar (~5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -2128,7 +2203,7 @@
       "id": "aartselaar-beukenhoflaan-21b",
       "status": "actief",
       "category": "topkandidaat",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 5.3,
       "address": "Beukenhoflaan 21B, 2630 Aartselaar",
@@ -2158,7 +2233,7 @@
       "listed_duration": "Sinds 2026-10-12",
       "first_published_estimate": "2026-10-12",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Zeer rustige, groene woonwijk ('Residentie De Leug') in Aartselaar (~5 km van Boom).",
       "deviation_reason": null,
       "rejection_reason": null,
@@ -2192,11 +2267,11 @@
     },
     {
       "id": "boom-marcella-van-den-brilplein-8-011",
-      "status": "actief",
-      "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Marcella Van Den Brilplein 8 bus 01.1, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -2224,10 +2299,10 @@
       "listed_duration": "6 maanden",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Autoluw plein vlak bij de Rupeloever en De Schorre in Boom.",
       "deviation_reason": "Nieuwbouw (21% BTW): €326.760 excl. BTW zit nipt onder €330k, maar ondergrondse staanplaats/berging komt er waarschijnlijk nog bovenop",
-      "rejection_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): nieuwbouw (21% BTW) overschrijdt het plafond van ~€315.000 excl. BTW (incl. verplichte staanplaats/berging → > €380.000 incl. BTW).",
       "highlights": [
         "Volledig afgewerkte BEN-nieuwbouw (E12 / EPC A 16 kWh/m²) met zonnepanelen",
         "120 m² & 3 slaapkamers; al ~6 maanden beschikbaar ('Nieuwe voorwaarden')"
@@ -2260,7 +2335,7 @@
       "id": "boom-kapelstraat-65",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.5,
       "address": "Kapelstraat 65, 2850 Boom",
@@ -2295,7 +2370,7 @@
       "listed_duration": "1 dag",
       "first_published_estimate": "2026-11-12",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat vlak bij park en centrum Boom.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2333,9 +2408,9 @@
     },
     {
       "id": "boom-advokaatstraat-74-c",
-      "status": "actief",
-      "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.3,
       "address": "Advokaatstraat 74 bus C (unit A0.4), 2850 Boom",
@@ -2365,10 +2440,10 @@
       "listed_duration": "Sinds 2026-12-11",
       "first_published_estimate": "2026-12-11",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustig gelegen in de binnentuinen van het gerenoveerde Clarissenklooster in Boom-centrum.",
       "deviation_reason": "Nieuwbouw op plan (oplevering 2027, 21% BTW): €299.000 + verplichte staanplaats €27.500 = €326.500 excl. BTW (~€395k incl. BTW)",
-      "rejection_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): nieuwbouw (21% BTW) overschrijdt het plafond van ~€315.000 excl. BTW (incl. verplichte staanplaats/berging → > €380.000 incl. BTW).",
       "highlights": [
         "Unieke groene kloostertuin-setting midden in Boom",
         "Collectieve warmtepomp, keukeneiland & ZW-terras",
@@ -2402,9 +2477,9 @@
       "id": "boom-kapelstraat-47",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Kapelstraat 47, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -2432,7 +2507,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in Boom-centrum nabij het park en winkels.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2465,9 +2540,9 @@
       "id": "boom-voetballersstraat-33",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Voetballersstraat 33, 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -2495,7 +2570,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige lokale woonstraat in Boom zonder zwaar doorgaand verkeer.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2532,7 +2607,7 @@
       "id": "boom-kruiskenslei-28",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 1.5,
       "address": "Kruiskenslei 28, 2850 Boom",
@@ -2557,12 +2632,12 @@
       "outdoor_space": "Zuidwestgericht terras met pergola (2023) en tuin",
       "construction_year": null,
       "elevator": null,
-      "parking": "Optionele garagebox bij aan te kopen (€25.000 -> totaal €389.000 binnen plafond)",
+      "parking": "Optionele garagebox bij aan te kopen (+€25.000; zonder garage €364.000 binnen budget)",
       "availability": "Vrij bij akte",
       "listed_duration": "1 week",
       "first_published_estimate": "2026-12-12",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Residentiële straat in Boom-Noord nabij gemeentepark.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2595,6 +2670,10 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/kruiskenslei-28-2850-boom/1982982?l=1423337503"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/boom/2850/22060441"
         }
       ],
       "ranking_score": 108
@@ -2603,7 +2682,7 @@
       "id": "boom-noeveren-185",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 1.5,
       "address": "Noeveren 185, 2850 Boom",
@@ -2633,7 +2712,7 @@
       "listed_duration": "7 uur",
       "first_published_estimate": "2026-11-22",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Karaktervolle, autoluwe wijk Noeveren langs het water tussen Boom en Niel.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2670,7 +2749,7 @@
       "id": "boom-gendarmerielaan-10",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 1.3,
       "address": "Gendarmerielaan 10, 2850 Boom",
@@ -2700,7 +2779,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-12-09",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Doodlopende woonstraat in Boom zonder doorgaand verkeer, vlak bij park en scholen.",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2741,7 +2820,7 @@
       "id": "niel-hellegat-48",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.2,
       "address": "Hellegat 48, 2845 Niel",
@@ -2776,7 +2855,7 @@
       "listed_duration": "1 week",
       "first_published_estimate": "2026-10-11",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustig gelegen vlak aan de Rupel en natuurgebied Walenhoek tussen Boom en Niel (~2,5 km van Boom).",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -2813,7 +2892,7 @@
       "id": "boom-frans-de-schutterlaan-25-5",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.2,
       "address": "Frans De Schutterlaan 25 bus 5, 2850 Boom",
@@ -2843,7 +2922,7 @@
       "listed_duration": "Sinds 2026-12-14",
       "first_published_estimate": "2026-12-14",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Centrale laan op 320 m van station Boom (slaapkamers en terras liggen rustig achteraan).",
       "deviation_reason": "Zone 1 met EPC D (334 kWh/m², elektrische verwarming – géén renovatieplicht)",
       "rejection_reason": null,
@@ -2872,6 +2951,10 @@
         {
           "channel": "Immoscoop",
           "url": "https://www.immoscoop.be/te-koop/2850-boom/1SB0F"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/appartement/LTP9Q"
         }
       ],
       "ranking_score": 96
@@ -2880,7 +2963,7 @@
       "id": "boom-kaai-31",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 0.4,
       "address": "Kaai 31, 2850 Boom",
@@ -2910,7 +2993,7 @@
       "listed_duration": "2 weken",
       "first_published_estimate": "2026-12-04",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Topligging aan de wandelkaai langs de Rupel in Boom.",
       "deviation_reason": "Zone 1 met EPC D (315 kWh/m² – géén renovatieplicht)",
       "rejection_reason": null,
@@ -2939,6 +3022,14 @@
         {
           "channel": "Realo",
           "url": "https://www.realo.be/nl/kaai-31-2850-boom/1981652?l=520457983"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S5TQ"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/appartement/LTJ86"
         }
       ],
       "ranking_score": 96
@@ -2947,7 +3038,7 @@
       "id": "hoboken-roodenbekehoek-2-103",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 10.2,
       "address": "Roodenbekehoek 2 bus 103, 2660 Hoboken",
@@ -2977,7 +3068,7 @@
       "listed_duration": "Sinds 2026-12-03",
       "first_published_estimate": "2026-12-03",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige, recente woonwijk in Hoboken-Zuid richting Hemiksem/Schelde (~9,4 km van Boom).",
       "deviation_reason": "Zone 2 (~9,4 km ten noorden van Boom)",
       "rejection_reason": null,
@@ -3004,7 +3095,7 @@
       "id": "rumst-pierstraat-131",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 2.9,
       "address": "Pierstraat 131, 2840 Rumst (Reet/Rumst)",
@@ -3034,7 +3125,7 @@
       "listed_duration": "Zonet",
       "first_published_estimate": "2026-11-30",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Verbindingswoonstraat tussen Reet en Rumst/Aartselaar op ~4 km van Boom (verkeersdrukte ter plaatse even checken).",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -3071,7 +3162,7 @@
       "id": "hemiksem-scheldeoever-15",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 6.4,
       "address": "Scheldeoever 15, 2620 Hemiksem",
@@ -3101,7 +3192,7 @@
       "listed_duration": "Sinds 2026-10-29",
       "first_published_estimate": "2026-10-29",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Zeer rustige, autoluwe nieuwe verkaveling langs de Scheldeoever in Hemiksem (~6,5 km van Boom).",
       "deviation_reason": "Zone 2 (~6,5 km ten noordwesten van Boom)",
       "rejection_reason": null,
@@ -3129,7 +3220,7 @@
       "id": "edegem-buizegemhof-6-0021",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 9.6,
       "address": "Buizegemhof 6 bus 0021, 2650 Edegem",
@@ -3159,7 +3250,7 @@
       "listed_duration": "Sinds 2026-12-17",
       "first_published_estimate": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Autoluw, groen binnenhof ('Buizegemhof') in Edegem (~8,5 km van Boom).",
       "deviation_reason": "Zone 2 (~8,5 km ten noorden van Boom)",
       "rejection_reason": null,
@@ -3186,7 +3277,7 @@
       "id": "niel-eerste-meistraat-65",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.6,
       "address": "Eerste Meistraat 65, 2845 Niel",
@@ -3194,10 +3285,15 @@
       "postal_code": "2845",
       "property_type": "Woning",
       "price_eur": 375000,
-      "previous_price_eur": null,
-      "price_drop_eur": null,
+      "previous_price_eur": 382000,
+      "price_drop_eur": 7000,
       "vat_regime": "2% registratierechten",
       "price_history": [
+        {
+          "date": "2026-09-30",
+          "price": 382000,
+          "note": "Oorspronkelijke vraagprijs (Imino prijshistoriek)"
+        },
         {
           "date": "2026-12-18",
           "price": 375000,
@@ -3216,11 +3312,12 @@
       "listed_duration": "2 weken",
       "first_published_estimate": "2026-09-30",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in Niel op wandelafstand van voorzieningen (~3,5 km van Boom).",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
       "highlights": [
+        "Prijsdaling van €382.000 naar €375.000 (-€7.000 sinds sept 2026)",
         "EPC C (210 kWh/m² – dicht tegen label B)",
         "Ruime tuin (perceel 228 m²) & 4 slaapkamers"
       ],
@@ -3256,7 +3353,7 @@
       "id": "schelle-ceulemansstraat-48",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 4.7,
       "address": "Ceulemansstraat 48, 2627 Schelle",
@@ -3286,7 +3383,7 @@
       "listed_duration": "6 dagen",
       "first_published_estimate": "2026-09-30",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat vlak bij het centrum en station van Schelle (~4,5 km van Boom).",
       "deviation_reason": "Woning / huis (enkel appartementen komen bij Topkandidaten)",
       "rejection_reason": null,
@@ -3326,7 +3423,7 @@
       "id": "hemiksem-emiel-creadolaan-45-4",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 6.9,
       "address": "Emiel Creadolaan 45 bus 4, 2620 Hemiksem",
@@ -3356,7 +3453,7 @@
       "listed_duration": "Sinds 2026-12-14",
       "first_published_estimate": "2026-12-14",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in Hemiksem (~6,6 km van Boom).",
       "deviation_reason": "Zone 2 (~6,6 km van Boom)",
       "rejection_reason": null,
@@ -3383,7 +3480,7 @@
       "id": "blaasveld-dorpsstraat-70-101",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 5.5,
       "address": "Dorpsstraat 70 bus 101, 2830 Blaasveld (Willebroek)",
@@ -3413,7 +3510,7 @@
       "listed_duration": "Actief (geregistreerd op 18/12/2026)",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Dorpskern Blaasveld vlak bij natuurgebied Het Broek (~5,3 km van Boom).",
       "deviation_reason": "Zone 2 (~5,3 km van Boom)",
       "rejection_reason": null,
@@ -3440,7 +3537,7 @@
       "id": "tisselt-blaasveldstraat-128-102",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 5.6,
       "address": "Blaasveldstraat 128 bus 102, 2830 Tisselt (Willebroek)",
@@ -3470,7 +3567,7 @@
       "listed_duration": "Sinds 2026-11-26",
       "first_published_estimate": "2026-11-26",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Dorpsstraat in Tisselt op ~5,8 km van Boom.",
       "deviation_reason": "Zone 2 (~5,8 km ten zuiden van Boom)",
       "rejection_reason": null,
@@ -3497,9 +3594,9 @@
       "id": "kontich-beemdenlaan-23b",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
-      "distance_boom_km": 8.0,
+      "distance_boom_km": 8,
       "address": "Beemdenlaan 23B, 2550 Kontich",
       "municipality": "Kontich",
       "postal_code": "2550",
@@ -3527,7 +3624,7 @@
       "listed_duration": "Sinds 2026-11-06",
       "first_published_estimate": "2026-11-06",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige residentiële laan in Kontich (~7,6 km van Boom).",
       "deviation_reason": "Zone 2 (~7,6 km ten noordoosten van Boom)",
       "rejection_reason": null,
@@ -3554,7 +3651,7 @@
       "id": "puurs-tersagostraat-1-112",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 2,
       "distance_boom_km": 6.3,
       "address": "A. Tersagostraat 1 bus 1.12, 2870 Puurs",
@@ -3584,7 +3681,7 @@
       "listed_duration": "Sinds 2026-04-27",
       "first_published_estimate": "2026-04-27",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige straat in Puurs-centrum nabij station (~6,5 km van Boom).",
       "deviation_reason": "Zone 2 (~6,5 km ten zuidwesten van Boom)",
       "rejection_reason": null,
@@ -3611,7 +3708,7 @@
       "id": "niel-landbouwstraat-69",
       "status": "actief",
       "category": "licht_afwijkend",
-      "is_new_in_run": true,
+      "is_new_in_run": false,
       "zone": 1,
       "distance_boom_km": 3.5,
       "address": "Landbouwstraat 69, 2845 Niel",
@@ -3641,7 +3738,7 @@
       "listed_duration": "2 dagen",
       "first_published_estimate": null,
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-21",
       "location_assessment": "Rustige woonstraat in Niel (~3,6 km van Boom).",
       "deviation_reason": "Woning + Zone 1 met EPC D (360 kWh/m² – géén renovatieplicht)",
       "rejection_reason": null,
@@ -3679,7 +3776,7 @@
       "category": "afgekeurd",
       "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 1.0,
+      "distance_boom_km": 1,
       "address": "Advokaatstraat 74 bus B (unit A0.3), 2850 Boom",
       "municipality": "Boom",
       "postal_code": "2850",
@@ -3875,7 +3972,7 @@
       "category": "afgekeurd",
       "is_new_in_run": false,
       "zone": 1,
-      "distance_boom_km": 4.0,
+      "distance_boom_km": 4,
       "address": "Provinciale Steenweg 427, 2627 Schelle",
       "municipality": "Schelle",
       "postal_code": "2627",
@@ -4137,6 +4234,1819 @@
         }
       ],
       "ranking_score": 20
+    },
+    {
+      "id": "boom-robert-vekemansplein-4-003",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1,
+      "address": "Robert Vekemansplein 4 bus 003, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Gelijkvloers appartement",
+      "price_eur": 240000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten (doorverkoop 2023 – verifieer bij makelaar)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 240000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 74,
+      "bedrooms": 1,
+      "living_area_m2": 73,
+      "outdoor_space": "Ruim zonnig terras (8 m²) aan rustige binnentuin",
+      "construction_year": 2023,
+      "elevator": true,
+      "parking": "Autostaanplaats optioneel bij te kopen of te huren",
+      "availability": "Vrij bij akte (instapklaar BEN-appartement)",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-12-04",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Autoluw nieuw plein vlak aan de Rupel en De Schorre; rustige binnentuin zonder doorgaand verkeer.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Uitzonderlijke prijs/kwaliteit: €240.000 voor bouwjaar 2023 & BEN EPC A (74 kWh/m²)!",
+        "Zonnepanelen, kookeiland & zonnig gelijkvloers terras aan rustige binnentuin",
+        "Staanplaats apart bij te kopen/huren (totaal blijft ruim onder budget)"
+      ],
+      "agency": "VB Vastgoed",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/6f55638d-5f1b-474e-8dc2-121134a9e7fa/736x736/ce28adc8ac8e07623b78fdb51a00a582.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Robert%20Vekemansplein%204%20bus%20003%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0924256,4.3779474",
+      "coordinates": {
+        "lat": 51.092426,
+        "lng": 4.377947
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/gelijkvloerse-verdieping/te-koop/boom/2850/22041865"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S5C5"
+        }
+      ],
+      "ranking_score": 170
+    },
+    {
+      "id": "niel-irisstraat-34-102",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 3.4,
+      "address": "Irisstraat 34 bus 1.02, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Appartement (1e verdieping)",
+      "price_eur": 349000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "Bestaande doorverkoop bouwjaar 2023 (check 2% reg. bij Dewaele)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 349000,
+          "note": "Nieuw in Avant-Première (Immoscoop Only)"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 13,
+      "bedrooms": 1,
+      "living_area_m2": 66,
+      "outdoor_space": "Zuidwestgericht terras (5 m²)",
+      "construction_year": 2023,
+      "elevator": true,
+      "parking": "2 extra ruime ondergrondse autostaanplaatsen + afgesloten kelderberging inbegrepen",
+      "availability": "Vrij bij akte (volledig geschilderd & instapklaar)",
+      "listed_duration": "Nieuw (Avant-Première)",
+      "first_published_estimate": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Nieuwe, rustige residentiële verkaveling in Niel op wandelafstand van het station (~3,4 km van Boom).",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Immoscoop Only (Avant-Première)! Zeer recent (2023) BEN-niveau: EPC A (13 kWh/m², E-peil 9)",
+        "Inclusief 2 ruime ondergrondse autostaanplaatsen, kelderberging & lift",
+        "Zonnepanelen, vloerverwarming, ventilatie type D & fiscaal voordeel onroerende voorheffing"
+      ],
+      "agency": "Dewaele Boom",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/db5fb05d-69d1-4a46-8a7c-5ad50c3e9c1d-768.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Irisstraat%2034%2C%202845%20Niel%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Irisstraat%2034%2C%202845%20Niel%2C%20Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.1112,
+        "lng": 4.3345
+      },
+      "sources": [
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2845-niel/1SEJS"
+        }
+      ],
+      "ranking_score": 165
+    },
+    {
+      "id": "boom-colonel-silvertopstraat-29-02",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.5,
+      "address": "Colonel Silvertopstraat 29 bus 02, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Gelijkvloers appartement",
+      "price_eur": 249000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 249000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 171,
+      "bedrooms": 1,
+      "living_area_m2": 76,
+      "outdoor_space": "Zonnig terras (26 m²) + privétuin (75 m²) met zicht op de Rupel",
+      "construction_year": 2014,
+      "elevator": true,
+      "parking": "Eigen parkeerplaats (1) in rustige doodlopende straat",
+      "availability": "Vrij bij akte (staat: als nieuw)",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-12-03",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Doodlopende, rustige woonstraat pal aan de Rupel op wandelafstand van station en centrum Boom.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Bouwjaar 2014 (staat: als nieuw) voor €249.000 in doodlopende straat aan het water",
+        "Royale buitenruimte: 26 m² terras + 75 m² zonnige privétuin met Rupelzicht!",
+        "Eigen parkeerplaats inbegrepen & EPC B (171 kWh/m²)"
+      ],
+      "agency": "Immo Consult Boom",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/779c1571-e74a-48ce-aa1e-e7b4595a5bdf/736x736/a410343e8bff545c63e5175ef9fb3644.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Colonel%20Silvertopstraat%2029%20bus%2002%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0859315,4.360411",
+      "coordinates": {
+        "lat": 51.085932,
+        "lng": 4.360411
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/22040199"
+        }
+      ],
+      "ranking_score": 164
+    },
+    {
+      "id": "rumst-waterkant-ben-2020-350k",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.7,
+      "address": "Omgeving Waterkant / Nieuwstraat, 2840 Rumst (Terhagen)",
+      "municipality": "Rumst (Terhagen)",
+      "postal_code": "2840",
+      "property_type": "Appartement",
+      "price_eur": 350000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten (bestaande bouw 2020)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 350000,
+          "note": "Nieuw geregistreerd op 21/12/2026"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 1,
+      "bedrooms": 1,
+      "living_area_m2": 93,
+      "outdoor_space": "Buitenruimte (details op aanvraag bij makelaar)",
+      "construction_year": 2020,
+      "elevator": true,
+      "parking": "Parkeergelegenheid in recente woonwijk",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-19",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonomgeving in Terhagen/Rumst nabij de Rupeldijk (~2,7 km van Boom).",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Energieneutraal topniveau: EPC A (1 kWh/m²!) + warmtepomp, bouwjaar 2020",
+        "Ruim 1-slaapkamerappartement (93 m²) met luxueuze afwerking & inloopdouche",
+        "Al ~1 maand te koop (onderhandelingsmarge bespreekbaar)"
+      ],
+      "agency": "radixvastgoed.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/631ffcf1-49e4-399e-93a4-000bbec01957/e4a48ffc-3ec5-4a8f-bbac-9873d47c2a67.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.079249%2C%204.402388%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.079249,4.402388",
+      "coordinates": {
+        "lat": 51.079249,
+        "lng": 4.402388
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/631ffcf1-49e4-399e-93a4-000bbec01957"
+        }
+      ],
+      "ranking_score": 158
+    },
+    {
+      "id": "boom-modern-dakappartement-2023-279k",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.1,
+      "address": "Centrum Boom (recente residentie 2023), 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Dakappartement",
+      "price_eur": 279000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "Bestaande doorverkoop bouwjaar 2023 (verifieer 2% reg. bij makelaar)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 279000,
+          "note": "Nieuw geregistreerd op 21/12/2026"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": null,
+      "bedrooms": 1,
+      "living_area_m2": 65,
+      "outdoor_space": "Niet expliciet vermeld (check terras bij Smarthouses)",
+      "construction_year": 2023,
+      "elevator": true,
+      "parking": "Parkeermogelijkheid in centrum / residentie",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustig gelegen in een recente residentie uit 2023 in het centrum van Boom.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Recente residentie (2023) met EPC A voor €279.000 in centrum Boom",
+        "Al ~1 maand te koop (onderhandelingsruimte mogelijk)"
+      ],
+      "agency": "smarthouses.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/816fb2e6-b9b3-3f9a-b80d-ba228347b7aa/cb64146b-8c05-43b5-86e1-5d3af5834d1c.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.087258%2C%204.364462%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.087258,4.364462",
+      "coordinates": {
+        "lat": 51.087258,
+        "lng": 4.364462
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/816fb2e6-b9b3-3f9a-b80d-ba228347b7aa"
+        }
+      ],
+      "ranking_score": 155
+    },
+    {
+      "id": "willebroek-scheldelaan-40-ds331",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 3.5,
+      "address": "Scheldelaan 40 (De Schalk – unit DS3.31), 2830 Willebroek",
+      "municipality": "Willebroek",
+      "postal_code": "2830",
+      "property_type": "Duplexappartement (3e + 4e verd.)",
+      "price_eur": 338000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "Registratierechten app. (€320.000) + verplichte staanplaats (€18.000 onder BTW)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 338000,
+          "note": "Nieuw geregistreerd (€320k + €18k verplichte staanplaats)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": null,
+      "bedrooms": 3,
+      "living_area_m2": 140,
+      "outdoor_space": "Zonnig leefterras + terras bij 2 slaapkamers",
+      "construction_year": 2011,
+      "elevator": true,
+      "parking": "Eigen staanplaats verplicht mee aan te kopen (€18.000 – reeds verrekend in totaalprijs)",
+      "availability": "Vrij bij akte",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-12-05",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustig residentieel project De Schalk in Willebroek (~3,5 km van Boom), vlotte verbinding A12/N16.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Royale 140 m² duplex met 3 slaapkamers & meerdere zonnige terrassen",
+        "Verkoop appartement onder registratierechten (geen 21% BTW op het appartement!)",
+        "Inclusief verplichte staanplaats (€320k + €18k = €338k all-in vraagprijs)"
+      ],
+      "agency": "Investpro",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/a188366e-eca1-46c4-a3fe-db4868c8df2c-768.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scheldelaan%2040%2C%202830%20Willebroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.059639,4.34422",
+      "coordinates": {
+        "lat": 51.059639,
+        "lng": 4.34422
+      },
+      "sources": [
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2830-willebroek/1S8SO"
+        }
+      ],
+      "ranking_score": 153
+    },
+    {
+      "id": "boom-jb-corremansstraat-82-5",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 0.5,
+      "address": "Jan Baptist Corremansstraat 82 bus 5, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement (1e verdieping)",
+      "price_eur": 209000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 209000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 106,
+      "bedrooms": 2,
+      "living_area_m2": 72,
+      "outdoor_space": "Terras (5 m²)",
+      "construction_year": 1989,
+      "elevator": false,
+      "parking": "Rustig straatparkeren in doodlopende straat",
+      "availability": "Vrij bij akte (kleinschalig gebouw, aparte meters)",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-12-02",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige doodlopende straat vlak bij dorpskern, station Boom en recreatiedomein De Schorre.",
+      "deviation_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€209.000) ligt onder €220.000.",
+      "highlights": [
+        "Scherpe prijs (€209.000) voor 2 slaapkamers & EPC B (106 kWh/m² – bijna EPC A!)",
+        "Rustige doodlopende straat, geïsoleerd dak, dubbel/driedubbel glas & conforme elektriciteit",
+        "Kleinschalig gebouw (2 verd., geen lift → lage vaste kosten), privé-kelder & 5 m² terras"
+      ],
+      "agency": "Hans Immo",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/c044af83-a8d0-4327-bbe1-65e07e93d6a6/736x736/48f31457cadafd416d3636d8a2a50d0f.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jan%20Baptist%20Corremansstraat%2082%20bus%205%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0898552,4.3612092",
+      "coordinates": {
+        "lat": 51.089855,
+        "lng": 4.361209
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/1b667816-ff05-3391-aabe-49eb2ba171b5"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/22036411"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/1S3GQ"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/appartement/LTH5U"
+        }
+      ],
+      "ranking_score": 152
+    },
+    {
+      "id": "ruisbroek-sint-katharinastraat-153-14",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.5,
+      "address": "Sint-Katharinastraat 153 bus 14, 2870 Ruisbroek",
+      "municipality": "Ruisbroek",
+      "postal_code": "2870",
+      "property_type": "Appartement",
+      "price_eur": 249000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 249000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 171,
+      "bedrooms": 2,
+      "living_area_m2": 93,
+      "outdoor_space": "Terras (12 m²)",
+      "construction_year": 1998,
+      "elevator": null,
+      "parking": "Eigen parkeerplaats (1) inbegrepen",
+      "availability": "Vrij bij akte (staat: als nieuw)",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-15",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Dorpsstraat in Ruisbroek (Puurs-Sint-Amands) op ~2,5 km van Boom, vlotte treinverbinding.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "2 slaapkamers (93 m²), terras van 12 m² én eigen parkeerplaats voor €249.000",
+        "Uitstekend onderhouden (staat: als nieuw) & EPC B (171 kWh/m²)",
+        "Al ruim 1 maand online (ruimte voor onderhandeling)"
+      ],
+      "agency": "Particulier / Immoweb",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/c7a57166-8b09-45bb-8338-4889bfec581a/736x736/6b7c4a34c457ab49d7ad45bf74ca20f4.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sint-Katharinastraat%20153%20bus%2014%2C%202870%20Ruisbroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.077272,4.3346347",
+      "coordinates": {
+        "lat": 51.077272,
+        "lng": 4.334635
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/puurs-sint-amands/2870/21991341"
+        }
+      ],
+      "ranking_score": 151
+    },
+    {
+      "id": "boom-tuyaertsstraat-13-5",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.1,
+      "address": "Tuyaertsstraat 13 bus 5, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement (1e verdieping)",
+      "price_eur": 239000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 239000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 181,
+      "bedrooms": 2,
+      "living_area_m2": 122,
+      "outdoor_space": "Terras aan keuken (6 m²)",
+      "construction_year": 1970,
+      "elevator": true,
+      "parking": "Centrumparkeren + gemeenschappelijke fietsenberging & afgesloten privé-berging",
+      "availability": "Vrij bij akte (gerenoveerd & conforme elektriciteit)",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-11-30",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige centrumstraat in Boom op wandelafstand van winkels, park en scholen.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Uitzonderlijk ruim (122 m²) gerenoveerd 2-slaapkamerappartement voor €239.000",
+        "EPC B (181 kWh/m²), lift aanwezig, conforme elektriciteit & terras (6 m²)",
+        "Aanwezig op 4 kanalen (Imino, Immoweb, Immoscoop & Zimmo)"
+      ],
+      "agency": "Groep Kerremans",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/cd3b891b-7b2b-46de-ad9d-4b83139d6394/736x736/a68cfbefa75a2883501e764a679262ae.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tuyaertsstraat%2013%20bus%205%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0880925,4.3667757",
+      "coordinates": {
+        "lat": 51.088093,
+        "lng": 4.366776
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/471f05f9-56f5-3274-a137-86021351989b"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/22029456"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/135EA"
+        },
+        {
+          "channel": "Zimmo",
+          "url": "https://www.zimmo.be/nl/boom-2850/te-koop/appartement/LTF7O"
+        }
+      ],
+      "ranking_score": 150
+    },
+    {
+      "id": "ruisbroek-sint-katharinastraat-189-s013",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.4,
+      "address": "Sint-Katharinastraat 189 bus 04 (S0.13), 2870 Ruisbroek",
+      "municipality": "Ruisbroek",
+      "postal_code": "2870",
+      "property_type": "Appartement",
+      "price_eur": 225000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 225000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 76,
+      "bedrooms": 1,
+      "living_area_m2": 70,
+      "outdoor_space": "Terras (8 m²)",
+      "construction_year": 2014,
+      "elevator": true,
+      "parking": "Parkeeropties bij Residentie Hof Ter Zielbeek",
+      "availability": "Momenteel verhuurd (4,86% rendement – opzegtermijn voor eigen bewoning checken)",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-19",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Recente Residentie Hof Ter Zielbeek in Ruisbroek (~2,4 km van Boom).",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Scherpe prijs (€225.000) voor bouwjaar 2014 & EPC A (76 kWh/m²)",
+        "Terras van 8 m² & lift aanwezig",
+        "Let op: momenteel verhuurd (rekening houden met wettelijke opzegtermijn voor eigen bewoning)"
+      ],
+      "agency": "ERA INVEST",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/65e24378-72ef-4a1d-ad28-eff5832cd94c/736x736/c5da21f5860d88f038e0a366844f4e52.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sint-Katharinastraat%20189%2C%202870%20Ruisbroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.076156,4.336824",
+      "coordinates": {
+        "lat": 51.076156,
+        "lng": 4.336824
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/puurs-sint-amands/2870/22003090"
+        }
+      ],
+      "ranking_score": 149
+    },
+    {
+      "id": "boom-grote-markt-10-006",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 0.3,
+      "address": "Grote Markt 10 bus 006, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement",
+      "price_eur": 215000,
+      "previous_price_eur": 230000,
+      "price_drop_eur": 15000,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-10-01",
+          "price": 230000,
+          "note": "Oorspronkelijke vraagprijs Immoweb"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 215000,
+          "note": "Prijsdaling van €15.000 geregistreerd op 21/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 235,
+      "bedrooms": 3,
+      "living_area_m2": 90,
+      "outdoor_space": "Niet vermeld",
+      "construction_year": 1973,
+      "elevator": true,
+      "parking": "Centrumparkeren nabij Grote Markt / Kaai",
+      "availability": "Vrij bij akte",
+      "listed_duration": "2,5 maanden",
+      "first_published_estimate": "2026-10-01",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Gelegen aan de Grote Markt in hartje Boom, vlak bij de Rupelkaai en winkels (geen steenweg).",
+      "deviation_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€215.000) ligt onder €220.000.",
+      "highlights": [
+        "Forse prijsdaling van €230.000 naar €215.000 (-€15.000)!",
+        "3 slaapkamers (90 m²) in goede staat met EPC C (235 kWh/m²)",
+        "Al 2,5 maanden te koop (verdere onderhandelingsruimte mogelijk)"
+      ],
+      "agency": "Dewaele Boom",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/a69d2599-1022-469e-90cd-0a48c28cff8e/736x736/fc2003cf1e314c4d719bd5b0dadf1c9c.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grote%20Markt%2010%20bus%20006%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0855643,4.3635616",
+      "coordinates": {
+        "lat": 51.085564,
+        "lng": 4.363562
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/21882142"
+        }
+      ],
+      "ranking_score": 147
+    },
+    {
+      "id": "boom-tuyaertsstraat-1-11",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.1,
+      "address": "Tuyaertsstraat 1 bus 1.1, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement (1e verdieping)",
+      "price_eur": 249000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 249000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 297,
+      "bedrooms": 2,
+      "living_area_m2": 88,
+      "outdoor_space": "Ruim terras (18 m²)",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Centrumparkeren nabij",
+      "availability": "Vrij bij akte (net gerenoveerd)",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-11-27",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Centrale maar rustige straat in Boom op wandelafstand van winkels en park.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Net volledig gerenoveerd 2-slaapkamerappartement (88 m²) voor €249.000",
+        "Ruim privéterras van 18 m²!",
+        "EPC C (297 kWh/m² – geen renovatieplicht)"
+      ],
+      "agency": "JACQ Real Estate",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/2028a050-8c76-4013-a186-16077b9ee894/736x736/cd9366b38c277c68e2642995be5a02bb.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tuyaertsstraat%201%20bus%201.1%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0879026,4.365842",
+      "coordinates": {
+        "lat": 51.087903,
+        "lng": 4.365842
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/22025173"
+        }
+      ],
+      "ranking_score": 146
+    },
+    {
+      "id": "boom-hoogstraat-6-011",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.2,
+      "address": "Hoogstraat 6 bus 01.1, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Duplexappartement (1e + 2e verd.)",
+      "price_eur": 269000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 269000,
+          "note": "Nieuw geregistreerd op 21/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": null,
+      "bedrooms": 2,
+      "living_area_m2": 148,
+      "outdoor_space": "Terras op 1e verdieping",
+      "construction_year": 2021,
+      "elevator": false,
+      "parking": "Mogelijkheid tot huren garagebox nabij + centrumparkeren",
+      "availability": "Momenteel verhuurd aan €923,23/mnd (opzegtermijn voor eigen bewoning voorzien)",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-11-28",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Centrale winkel-/woonstraat in hartje Boom nabij Grote Markt en station (geen gewestweg).",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Volledig gerenoveerd in 2021, royale 148 m² duplex met terras voor €269.000",
+        "EPC B & conforme elektriciteit; 2 ruime slaapkamers (14 & 34,4 m² met mezzanine)",
+        "Let op: momenteel verhuurd (€923,23/mnd) & geen lift"
+      ],
+      "agency": "Leximmo Reet",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/50c392d0-2fa8-4b3a-830b-6a94b87200e4-1024.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hoogstraat%206%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0861702,4.3658442",
+      "coordinates": {
+        "lat": 51.08617,
+        "lng": 4.365844
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/87ce4c4e-0b23-35a5-86c0-8965d68194fa"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2850-boom/109F9"
+        }
+      ],
+      "ranking_score": 145
+    },
+    {
+      "id": "boom-henri-spillemaeckersstraat-7-9c",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 0.2,
+      "address": "Henri Spillemaeckersstraat 7 bus 9C, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement (9e verdieping)",
+      "price_eur": 205000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 205000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 115,
+      "bedrooms": 3,
+      "living_area_m2": 95,
+      "outdoor_space": "Panoramisch uitzicht over Boom (check balkon bij makelaar)",
+      "construction_year": null,
+      "elevator": true,
+      "parking": "Parkeermogelijkheid rond de residentie",
+      "availability": "Vrij bij akte (grondig opgefrist & conforme elektriciteit)",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-12-08",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat in centrum Boom op wandelafstand van Rupel, winkels en station.",
+      "deviation_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€205.000) ligt onder €220.000.",
+      "highlights": [
+        "Zeer scherpe vraagprijs (€205.000) voor 3 slaapkamers (95 m²) met lift!",
+        "EPC B (115 kWh/m² op Immoweb; tekst Imino vermeldt C – attest opvragen) & conforme elektriciteit",
+        "Grondig opgefrist met panoramisch uitzicht vanaf 9e verdieping"
+      ],
+      "agency": "Immo Consult Boom",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/0a702b93-aa66-4640-ad9d-dad819c4a5db/736x736/e0f91871b0082a4d8f14c53640b6c85b.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Henri%20Spillemaeckersstraat%207%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0867883,4.3632911",
+      "coordinates": {
+        "lat": 51.086788,
+        "lng": 4.363291
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/9deb0320-1328-3eb5-87a7-aa0e5ce571d8"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/22051246"
+        },
+        {
+          "channel": "Immovlan",
+          "url": "https://immovlan.be/nl/detail/appartement/te-koop/2850/boom/rbx59526"
+        },
+        {
+          "channel": "Realo",
+          "url": "https://www.realo.be/nl/henri-spillemaeckersstraat-7-2850-boom/5667913"
+        }
+      ],
+      "ranking_score": 145
+    },
+    {
+      "id": "niel-matteottistraat-41-1r",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 4,
+      "address": "Matteottistraat 41 bus 1R, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Appartement (1e verdieping)",
+      "price_eur": 289000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 289000,
+          "note": "Nieuw geregistreerd via Immoscoop op 21/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 138,
+      "bedrooms": 2,
+      "living_area_m2": 129,
+      "outdoor_space": "Terras achteraan",
+      "construction_year": 1948,
+      "elevator": true,
+      "parking": "Straatparkeren in dorpskern Niel",
+      "availability": "Vrij bij akte (gerenoveerd)",
+      "listed_duration": "Actief (geregistreerd 21/12/2026)",
+      "first_published_estimate": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige dorpsstraat in hartje Niel (~3,9 km van Boom), nabij winkels en openbaar vervoer. (Let op: P/G-score D.)",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Gerenoveerd & royaal appartement (129 m²) met lift en terras achteraan voor €289.000",
+        "EPC B (138 kWh/m²) & 2 ruime slaapkamers (22 m² met dressing + 12 m²)",
+        "Aandachtspunt: P- en G-score D (middelgrote overstromingskans, niet in effectief overstromingsgevoelig gebied)"
+      ],
+      "agency": "ERA A",
+      "image_url": "https://d3bxv7ictuaqp8.cloudfront.net/8097f70f-e91e-4887-ae90-9b4269938f75-768.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Matteottistraat%2041%2C%202845%20Niel%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1141401,4.3288954",
+      "coordinates": {
+        "lat": 51.11414,
+        "lng": 4.328895
+      },
+      "sources": [
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2845-niel/135R3"
+        }
+      ],
+      "ranking_score": 143
+    },
+    {
+      "id": "schelle-kapelstraat-63-12",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 4.6,
+      "address": "Kapelstraat 63 bus 12, 2627 Schelle",
+      "municipality": "Schelle",
+      "postal_code": "2627",
+      "property_type": "Appartement",
+      "price_eur": 225000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 225000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 169,
+      "bedrooms": 2,
+      "living_area_m2": 87,
+      "outdoor_space": "Check terras bij Immo Point",
+      "construction_year": 1970,
+      "elevator": null,
+      "parking": "Eigen parkeerplaats (1) inbegrepen",
+      "availability": "Vrij bij akte (goede staat)",
+      "listed_duration": "3 maanden",
+      "first_published_estimate": "2026-09-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat in Schelle (~4,5 km van Boom), vlotte verbinding naar Antwerpen en Rupelstreek.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "2 slaapkamers (87 m²), EPC B (169 kWh/m²) én eigen parkeerplaats voor €225.000",
+        "Al 3 maanden te koop (goede onderhandelingspositie)"
+      ],
+      "agency": "Immo Point Zuidrand Schelle",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/f9ad0dad-166c-422d-8528-bdbddacdd7bb/736x736/2c55bcba1575a41cb7f9eb5b664a19c0.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kapelstraat%2063%20bus%2012%2C%202627%20Schelle%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1232056,4.3345403",
+      "coordinates": {
+        "lat": 51.123206,
+        "lng": 4.33454
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/schelle/2627/21856440"
+        }
+      ],
+      "ranking_score": 142
+    },
+    {
+      "id": "willebroek-scheldelaan-40-0323",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 3.5,
+      "address": "Scheldelaan 40 bus 0323, 2830 Willebroek",
+      "municipality": "Willebroek",
+      "postal_code": "2830",
+      "property_type": "Appartement (3e verdieping)",
+      "price_eur": 225000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 225000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 123,
+      "bedrooms": 1,
+      "living_area_m2": 72,
+      "outdoor_space": "Check terras bij ERA Vijfhoek",
+      "construction_year": 2011,
+      "elevator": true,
+      "parking": "Parkeermogelijkheden bij Residentie De Schalk",
+      "availability": "Vrij bij akte",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-12-02",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige residentie De Schalk in Willebroek (~3,5 km van Boom).",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Scherp geprijsd instapklaar 1-slpk appartement (72 m²) voor €225.000 in De Schalk",
+        "Sterke EPC B-score (123 kWh/m²) & lift aanwezig"
+      ],
+      "agency": "ERA Vijfhoek Willebroek",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/e637c32f-579b-4f6d-9f17-fc69440211a5/736x736/efaa7bdaf134c7ca96158283fe802dc4.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Scheldelaan%2040%20bus%200323%2C%202830%20Willebroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.059639,4.34422",
+      "coordinates": {
+        "lat": 51.059639,
+        "lng": 4.34422
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/willebroek/2830/22036668"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2830-willebroek/1S8TH"
+        }
+      ],
+      "ranking_score": 141
+    },
+    {
+      "id": "aartselaar-centrum-desmet-265k",
+      "status": "actief",
+      "category": "topkandidaat",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 4,
+      "address": "Omgeving centrum Aartselaar (via Vastgoed De Smet), 2630 Aartselaar",
+      "municipality": "Aartselaar",
+      "postal_code": "2630",
+      "property_type": "Appartement (2e verdieping)",
+      "price_eur": 265000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 265000,
+          "note": "Nieuw geregistreerd op 21/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 208,
+      "bedrooms": 3,
+      "living_area_m2": 98,
+      "outdoor_space": "2 terrassen met weids zicht achteraan",
+      "construction_year": 1998,
+      "elevator": false,
+      "parking": "Eigen garagebox achteraan + privatieve kelder inbegrepen",
+      "availability": "Vrij bij akte (conforme elektriciteit, geen lift)",
+      "listed_duration": "3 weken",
+      "first_published_estimate": "2026-11-28",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Woonomgeving op wandelafstand van centrum Aartselaar (~4 km van Boom) met weids uitzicht achteraan.",
+      "deviation_reason": null,
+      "rejection_reason": null,
+      "highlights": [
+        "Inclusief eigen garagebox, kelder & 2 terrassen met weids zicht voor €265.000",
+        "3 kamers (98 m²), EPC C (208 kWh/m² – net op grens B) & conforme elektriciteit",
+        "2e verdieping zonder lift (lage maandelijkse kosten)"
+      ],
+      "agency": "vastgoeddesmet.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/a90cf44a-9b31-308e-b595-e97ba48030d5/8ff077dd-2b35-476f-af64-914fc466c5ef.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.1195%2C%204.3936%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1195,4.3936",
+      "coordinates": {
+        "lat": 51.1195,
+        "lng": 4.3936
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/a90cf44a-9b31-308e-b595-e97ba48030d5"
+        }
+      ],
+      "ranking_score": 141
+    },
+    {
+      "id": "boom-jb-corremansstraat-17-1",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 0.5,
+      "address": "Jan Baptist Corremansstraat 17 bus 1, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement",
+      "price_eur": 219000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 219000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 267,
+      "bedrooms": 1,
+      "living_area_m2": 70,
+      "outdoor_space": "Niet vermeld",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Eigen parkeerplaats (1) inbegrepen",
+      "availability": "Vrij bij akte",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-15",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat in Boom nabij station en dorpskern (~0,5 km van centrum).",
+      "deviation_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€219.000) ligt onder €220.000.",
+      "highlights": [
+        "Betaalbaar instapklaar 1-slpk appartement (70 m²) met eigen parking voor €219.000",
+        "EPC C (267 kWh/m²), al ruim 1 maand online (ruimte voor bod)"
+      ],
+      "agency": "NEST HOMES",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/374db5a4-95d1-42ba-9b69-f8d23e51152f/736x736/ef085734903766af5bcf1e86a323d606.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jan%20Baptist%20Corremansstraat%2017%20bus%201%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.088864,4.3597558",
+      "coordinates": {
+        "lat": 51.088864,
+        "lng": 4.359756
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/21990780"
+        }
+      ],
+      "ranking_score": 138
+    },
+    {
+      "id": "aartselaar-beukenhoflaan-46-c",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 5.3,
+      "address": "Beukenhoflaan 46 bus C, 2630 Aartselaar",
+      "municipality": "Aartselaar",
+      "postal_code": "2630",
+      "property_type": "Appartement",
+      "price_eur": 215000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 215000,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 219,
+      "bedrooms": 1,
+      "living_area_m2": 70,
+      "outdoor_space": "Terras (7 m²)",
+      "construction_year": 1976,
+      "elevator": null,
+      "parking": "Vlot parkeren langs rustige Beukenhoflaan",
+      "availability": "Vrij bij akte (staat: als nieuw)",
+      "listed_duration": "2 weken",
+      "first_published_estimate": "2026-12-09",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Groene, rustige residentiële woonlaan in Aartselaar (~5,3 km hemelsbreed / rand Zone 1).",
+      "deviation_reason": null,
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€215.000) ligt onder €220.000.",
+      "highlights": [
+        "Instapklaar (staat: als nieuw) met 7 m² terras voor €215.000 in rustige Beukenhoflaan",
+        "EPC C (219 kWh/m²), 70 m² & 1 volwaardige slaapkamer"
+      ],
+      "agency": "Chase Vastgoed",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/1e13686b-8b7a-44b0-95da-5c6e84674750/736x736/96b8e7ebc018cea28c58f2bd44d91005.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beukenhoflaan%2046%20bus%20C%2C%202630%20Aartselaar%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1346816,4.3796108",
+      "coordinates": {
+        "lat": 51.134682,
+        "lng": 4.379611
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/aartselaar/2630/22054578"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2630-aartselaar/1S8MW"
+        }
+      ],
+      "ranking_score": 137
+    },
+    {
+      "id": "niel-tuyaertsstraat-32",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.6,
+      "address": "Tuyaertsstraat 32, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Woning (gesloten bebouwing)",
+      "price_eur": 355000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 355000,
+          "note": "Nieuw gepubliceerd op 18/12/2026"
+        }
+      ],
+      "epc_label": "B",
+      "epc_kwh_m2": 131,
+      "bedrooms": 3,
+      "living_area_m2": 151,
+      "outdoor_space": "Terras aan open keuken met groot schuifraam",
+      "construction_year": 2014,
+      "elevator": null,
+      "parking": "Rustig straatparkeren",
+      "availability": "Vrij bij akte (volledig gerenoveerd in 2014)",
+      "listed_duration": "3 dagen (nieuw 18/12)",
+      "first_published_estimate": "2026-12-18",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat in Niel op ~2,6 km van Boom.",
+      "deviation_reason": "Woning/huis in Zone 1 (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Gloednieuw op de markt (18/12): volledig gerenoveerde (2014) instapklare woning!",
+        "Sterke EPC B (131 kWh/m²), 151 m², 3 slaapkamers & moderne open keuken met kookeiland"
+      ],
+      "agency": "VMV-Vastgoed",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/12ce35c1-4e6f-4913-a4ca-4bde31a51b88/736x736/181a72be25448f6a46c788f2cdaa4338.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tuyaertsstraat%2032%2C%202845%20Niel%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1010136,4.3354509",
+      "coordinates": {
+        "lat": 51.101014,
+        "lng": 4.335451
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/2e84197e-0d37-3487-9e06-c08fa59797fa"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/niel/2845/22075120"
+        }
+      ],
+      "ranking_score": 144
+    },
+    {
+      "id": "schelle-reuteweg-21-nieuwbouw",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 4.4,
+      "address": "Reuteweg 21, 2627 Schelle",
+      "municipality": "Schelle",
+      "postal_code": "2627",
+      "property_type": "Nieuwbouwappartement (gelijkvloers)",
+      "price_eur": 299000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "Nieuwbouw 21% BTW (excl. verplichte ondergrondse parkeerplaats + berging)",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 299000,
+          "note": "Nieuw geregistreerd via Immovlan (21/12/2026)"
+        }
+      ],
+      "epc_label": "A",
+      "epc_kwh_m2": 99,
+      "bedrooms": 1,
+      "living_area_m2": 73,
+      "outdoor_space": "Ruim terras (15 m²)",
+      "construction_year": 2026,
+      "elevator": true,
+      "parking": "Ondergrondse parkeerplaats + private berging verplicht bij aan te kopen (check totaalprijs ≤ €330k excl. BTW)",
+      "availability": "Nieuwbouw sleutel-op-de-deur (Danneels Projects)",
+      "listed_duration": "1 week",
+      "first_published_estimate": "2026-12-11",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonomgeving in Schelle (~4,4 km van Boom).",
+      "deviation_reason": "Nieuwbouw onder 21% BTW – controleer exacte totaalprijs incl. verplichte ondergrondse staanplaats & berging (plafond ~€330k excl. BTW)",
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): nieuwbouw (21% BTW) overschrijdt het plafond van ~€315.000 excl. BTW (incl. verplichte staanplaats/berging → > €380.000 incl. BTW).",
+      "highlights": [
+        "Splinternieuw BEN gelijkvloers appartement met geothermische warmtepomp, vloerverwarming & zonnepanelen",
+        "Ruim terras van 15 m², kookeiland & lift",
+        "Let op: €299.000 excl. BTW en excl. verplichte parkeerplaats/berging"
+      ],
+      "agency": "Danneels Projects",
+      "image_url": null,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Reuteweg%2021%2C%202627%20Schelle%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Reuteweg%2021%2C%202627%20Schelle%2C%20Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.1255,
+        "lng": 4.3375
+      },
+      "sources": [
+        {
+          "channel": "Immovlan",
+          "url": "https://immovlan.be/nl/detail/appartement/te-koop/2627/schelle/rbx63551"
+        }
+      ],
+      "ranking_score": 140
+    },
+    {
+      "id": "willebroek-kloosterstraat-14",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 2.8,
+      "address": "Kloosterstraat 14, 2830 Willebroek",
+      "municipality": "Willebroek",
+      "postal_code": "2830",
+      "property_type": "Woning (met ruime garage)",
+      "price_eur": 349000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 349000,
+          "note": "Nieuw gepubliceerd op 20/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 282,
+      "bedrooms": 2,
+      "living_area_m2": 178,
+      "outdoor_space": "2 terrassen + tuin",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Ruime inpandige garage voor wagen, fietsen & opslag",
+      "availability": "Vrij bij akte (conforme elektriciteit)",
+      "listed_duration": "1 dag (nieuw 20/12)",
+      "first_published_estimate": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat nabij centrum Willebroek (~2,8 km van Boom).",
+      "deviation_reason": "Woning/huis in Zone 1 (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Gisteren (20/12) nieuw online: ruime 178 m² woning met inpandige garage, 2 terrassen & tuin",
+        "EPC C (282 kWh/m²), conforme elektriciteit & polyvalente gelijkvloerse ruimte"
+      ],
+      "agency": "mondovastgoed.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/a1009a84-19c4-3c88-90a8-bf8a409f00b7/a9be2f5d-fee7-4800-b743-83ae3df4becb.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kloosterstraat%2014%2C%202830%20Willebroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.06239,4.3617",
+      "coordinates": {
+        "lat": 51.06239,
+        "lng": 4.3617
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/a1009a84-19c4-3c88-90a8-bf8a409f00b7"
+        }
+      ],
+      "ranking_score": 138
+    },
+    {
+      "id": "niel-jean-jauresstraat-73",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 4.2,
+      "address": "Jean Jaurèsstraat 73, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Halfopen woning",
+      "price_eur": 375000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 375000,
+          "note": "Nieuw gepubliceerd vandaag 21/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 234,
+      "bedrooms": 3,
+      "living_area_m2": 144,
+      "outdoor_space": "Aangename stadstuin met terras & jacuzzi",
+      "construction_year": 1953,
+      "elevator": null,
+      "parking": "Straatparkeren in rustige woonstraat",
+      "availability": "Vrij bij akte (instapklaar)",
+      "listed_duration": "Vandaag nieuw (21/12)",
+      "first_published_estimate": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonstraat in Niel (~4,1 km van Boom).",
+      "deviation_reason": "Woning/huis in Zone 1 (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": null,
+      "highlights": [
+        "Vandaag (21/12) vers gepubliceerd op Imino & Immoweb!",
+        "Instapklare halfopen bebouwing met stadstuin, terras, EPC C (234 kWh/m²) & 3–4 slaapkamers"
+      ],
+      "agency": "Arcasa",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/368516ae-5cd5-4971-9989-3fea91ce959e/736x736/edfa1bb7783699842e0624c3dfecb68e.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Jean%20Jaur%C3%A8sstraat%2073%2C%202845%20Niel%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1145608,4.3255547",
+      "coordinates": {
+        "lat": 51.114561,
+        "lng": 4.325555
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/51e34b22-f1db-3e09-8f70-94e9001b0255"
+        },
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/niel/2845/22076679"
+        }
+      ],
+      "ranking_score": 136
+    },
+    {
+      "id": "boom-frans-de-schutterlaan-23-5",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 0.2,
+      "address": "Frans De Schutterlaan 23 bus 5, 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Appartement",
+      "price_eur": 224995,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 224995,
+          "note": "Nieuw geregistreerd (budget €200k–€400k)"
+        }
+      ],
+      "epc_label": "D",
+      "epc_kwh_m2": 321,
+      "bedrooms": 2,
+      "living_area_m2": 85,
+      "outdoor_space": "Check terras bij Dewaele Boom",
+      "construction_year": 2000,
+      "elevator": null,
+      "parking": "2 parkeerplaatsen vermeld op Immoweb",
+      "availability": "Vrij bij akte (goede staat)",
+      "listed_duration": "1 maand",
+      "first_published_estimate": "2026-11-13",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonlaan nabij het gemeentepark van Boom (~0,2 km van centrum).",
+      "deviation_reason": "EPC D (321 kWh/m² – geen renovatieplicht, net boven EPC C-grens)",
+      "rejection_reason": null,
+      "highlights": [
+        "Scherpe vraagprijs (€224.995) voor 2 slaapkamers (85 m²), bouwjaar 2000 & 2 parkeerplaatsen",
+        "EPC D (321 kWh/m²): geen renovatieplicht, dicht bij EPC C-grens (300)"
+      ],
+      "agency": "Dewaele Boom",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/3085d49f-0133-44ea-bd48-33340d8832de/736x736/8aa312fb6f36db8afa824e2465cb3768.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Frans%20De%20Schutterlaan%2023%20bus%205%2C%202850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0887806,4.3635851",
+      "coordinates": {
+        "lat": 51.088781,
+        "lng": 4.363585
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/boom/2850/21988308"
+        }
+      ],
+      "ranking_score": 135
+    },
+    {
+      "id": "willebroek-begoniastraat-2",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 4.4,
+      "address": "Begoniastraat 2, 2830 Willebroek",
+      "municipality": "Willebroek",
+      "postal_code": "2830",
+      "property_type": "Woning",
+      "price_eur": 389000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 389000,
+          "note": "Nieuw gepubliceerd op 18/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 256,
+      "bedrooms": 3,
+      "living_area_m2": 115,
+      "outdoor_space": "Check tuin/terras bij JACQ Real Estate",
+      "construction_year": null,
+      "elevator": null,
+      "parking": "Rustig straatparkeren",
+      "availability": "Vrij bij akte (net gerenoveerd)",
+      "listed_duration": "3 dagen (nieuw 18/12)",
+      "first_published_estimate": "2026-12-18",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige woonwijk in Willebroek (~4,4 km van Boom).",
+      "deviation_reason": "Woning/huis in Zone 1 (enkel appartementen komen bij Topkandidaten)",
+      "rejection_reason": "Buiten nieuwe budgetgrens (€220.000 – €380.000): vraagprijs (€389.000) ligt boven €380.000.",
+      "highlights": [
+        "Vers op de markt (18/12): net gerenoveerde instapklare woning met 3 slaapkamers",
+        "EPC C (256 kWh/m²) in rustige woonwijk"
+      ],
+      "agency": "JACQ Real Estate",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/863e9810-d30b-4c35-a2ed-5f0f50d8fd5f/736x736/1256307e500624813b095629203fd672.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Begoniastraat%202%2C%202830%20Willebroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.0501309,4.3470394",
+      "coordinates": {
+        "lat": 51.050131,
+        "lng": 4.347039
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/willebroek/2830/22073718"
+        }
+      ],
+      "ranking_score": 134
+    },
+    {
+      "id": "boom-woning-vanhaute-310k",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 1,
+      "distance_boom_km": 1,
+      "address": "Boom (via Vastgoed Van Haute), 2850 Boom",
+      "municipality": "Boom",
+      "postal_code": "2850",
+      "property_type": "Woning",
+      "price_eur": 310000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 310000,
+          "note": "Nieuw gepubliceerd op 19/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 213,
+      "bedrooms": 4,
+      "living_area_m2": 211,
+      "outdoor_space": "Check buitenruimte bij Vastgoed Van Haute",
+      "construction_year": 1899,
+      "elevator": null,
+      "parking": "Straatparkeren (exacte straat op aanvraag bij makelaar)",
+      "availability": "Vrij bij akte (goede staat)",
+      "listed_duration": "2 dagen (nieuw 19/12)",
+      "first_published_estimate": "2026-12-19",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Gelegen in Boom (2850); exacte straat en straatdrukte verifiëren bij Vastgoed Van Haute.",
+      "deviation_reason": "Woning/huis in Zone 1 & exacte straat nog te verifiëren bij makelaar",
+      "rejection_reason": null,
+      "highlights": [
+        "Nieuw sinds 19/12: ruime woning (211 m², 4 slpk.) in goede staat voor €310.000",
+        "Gunstige EPC C (213 kWh/m² – dicht bij EPC B)"
+      ],
+      "agency": "Vastgoed Van Haute",
+      "image_url": "https://media-resize.immowebstatic.be/classifieds/a48681db-dc8b-4d65-8b60-a0070636c4b1/736x736/7895026ac39caf58975fa4b18000bf98.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=2850%20Boom%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=2850%20Boom%2C%20Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.0875,
+        "lng": 4.3665
+      },
+      "sources": [
+        {
+          "channel": "Immoweb",
+          "url": "https://www.immoweb.be/nl/zoekertje/huis/te-koop/boom/2850/22075754"
+        }
+      ],
+      "ranking_score": 132
+    },
+    {
+      "id": "kontich-beemdenlaan-20",
+      "status": "actief",
+      "category": "licht_afwijkend",
+      "is_new_in_run": true,
+      "zone": 2,
+      "distance_boom_km": 8,
+      "address": "Beemdenlaan 20, 2550 Kontich",
+      "municipality": "Kontich",
+      "postal_code": "2550",
+      "property_type": "Gelijkvloers appartement",
+      "price_eur": 239000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 239000,
+          "note": "Nieuw gepubliceerd op 20/12/2026"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 204,
+      "bedrooms": 2,
+      "living_area_m2": 83,
+      "outdoor_space": "Tuin (gelijkvloers)",
+      "construction_year": 1975,
+      "elevator": false,
+      "parking": "Rustig parkeren in woonwijk Beemdenlaan",
+      "availability": "Vrij bij akte (badkamer & ketel recent vernieuwd)",
+      "listed_duration": "1 dag (nieuw 20/12)",
+      "first_published_estimate": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Rustige groene woonlaan in Kontich (~8,0 km van Boom).",
+      "deviation_reason": "Zone 2 (Kontich – ~8,0 km van Boom, buiten 5 km-voorkeurszone)",
+      "rejection_reason": null,
+      "highlights": [
+        "Gisteren (20/12) nieuw online: scherp geprijsd gelijkvloers 2-slpk appartement (€239.000) met tuin!",
+        "EPC C (204 kWh/m² – net op grens B), aparte dressing, recent vernieuwde badkamer & cv-ketel"
+      ],
+      "agency": "dehuisleverancier.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/3785192f-8a8d-38ee-85a9-172f7aa114d6/4b88b0b3-ddff-484c-a7f5-c9172b85f0fd.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Beemdenlaan%2020%2C%202550%20Kontich%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.1357186,4.4523468",
+      "coordinates": {
+        "lat": 51.135719,
+        "lng": 4.452347
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/3785192f-8a8d-38ee-85a9-172f7aa114d6"
+        }
+      ],
+      "ranking_score": 132
+    },
+    {
+      "id": "niel-biddit-rector-de-somerstraat-5",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 3.5,
+      "address": "Rector De Somerstraat 5 bus 2, 2845 Niel",
+      "municipality": "Niel",
+      "postal_code": "2845",
+      "property_type": "Assistentiewoning (Biddit)",
+      "price_eur": null,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "Openbare verkoop (Biddit)",
+      "price_history": [],
+      "epc_label": "B",
+      "epc_kwh_m2": null,
+      "bedrooms": 1,
+      "living_area_m2": null,
+      "outdoor_space": "Gelijkvloers",
+      "construction_year": 2018,
+      "elevator": true,
+      "parking": "Autostaanplaats",
+      "availability": "Verhuurd onder zorgwonen / assistentiewoning",
+      "listed_duration": "Biddit openbare verkoop",
+      "first_published_estimate": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Niel (2845) – uitgesloten wegens statuut assistentiewoning.",
+      "deviation_reason": null,
+      "rejection_reason": "Harde uitsluiting: assistentiewoning (verhuurd volgens contract dienstverlening zorgwonen Vlaanderen) & P/G-score D.",
+      "highlights": [],
+      "agency": "Biddit (Notarissen)",
+      "image_url": "https://www.biddit.be/stg/eco/images/p_edbbccb484ab401bbd107fa88334dd49/m/pp_11511c67263146edb0372900110b2a9e.jpeg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Rector%20De%20Somerstraat%205%2C%202845%20Niel%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/search/?api=1&query=Rector%20De%20Somerstraat%205%2C%202845%20Niel%2C%20Belgi%C3%AB&layer=c",
+      "coordinates": {
+        "lat": 51.111,
+        "lng": 4.331
+      },
+      "sources": [
+        {
+          "channel": "Biddit",
+          "url": "https://www.biddit.be/nl/catalog/detail/302844"
+        }
+      ],
+      "ranking_score": 0
+    },
+    {
+      "id": "willebroek-dokter-persoonslaan-15c",
+      "status": "afgekeurd",
+      "category": "afgekeurd",
+      "is_new_in_run": false,
+      "zone": 1,
+      "distance_boom_km": 3.1,
+      "address": "Dokter Persoonslaan 15C, 2830 Willebroek",
+      "municipality": "Willebroek",
+      "postal_code": "2830",
+      "property_type": "Appartement (te renoveren)",
+      "price_eur": 199000,
+      "previous_price_eur": null,
+      "price_drop_eur": null,
+      "vat_regime": "2% registratierechten",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 199000,
+          "note": "Uitgesloten wegens volledige renovatie nodig"
+        }
+      ],
+      "epc_label": "C",
+      "epc_kwh_m2": 225,
+      "bedrooms": 2,
+      "living_area_m2": 83,
+      "outdoor_space": "Zuidgericht terras",
+      "construction_year": null,
+      "elevator": false,
+      "parking": "Straatparkeren",
+      "availability": "Volledig te renoveren",
+      "listed_duration": "10 dagen",
+      "first_published_estimate": "2026-12-11",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "location_assessment": "Nabij brug van Willebroek – uitgesloten wegens staat (niet instapklaar).",
+      "deviation_reason": null,
+      "rejection_reason": "Harde uitsluiting: volgens beschrijving dient het appartement volledig gerenoveerd te worden (niet instapklaar).",
+      "highlights": [],
+      "agency": "century21.be",
+      "image_url": "https://media.imino.be/publication/thumbnail/9bec4716-52d8-302a-b655-9d088c9818ec/1f48c3ef-42b7-4fc7-98dd-dfe7e806017e.jpg",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dokter%20Persoonslaan%2015C%2C%202830%20Willebroek%2C%20Belgi%C3%AB",
+      "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=51.059738,4.361992",
+      "coordinates": {
+        "lat": 51.059738,
+        "lng": 4.361992
+      },
+      "sources": [
+        {
+          "channel": "Imino",
+          "url": "https://imino.be/nl/publication/9bec4716-52d8-302a-b655-9d088c9818ec"
+        },
+        {
+          "channel": "Immoscoop",
+          "url": "https://www.immoscoop.be/te-koop/2830-willebroek/1SA10"
+        }
+      ],
+      "ranking_score": 0
     }
   ]
 }

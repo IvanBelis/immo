@@ -1,7 +1,7 @@
 # Vastgoedzoektocht – Regio Boom
 
 ## Doelstelling
-Het vinden van een geschikt **appartement** of **kleine woning** voor mijn **zoon** in of rond **Boom (2850)**.
+Het vinden van een geschikt **appartement** of **kleine woning** in of rond **Boom (2850)**.
 
 ---
 
@@ -44,11 +44,11 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 ### Kernvereisten
 - **Type pand:** Appartement (voorkeur – komt in aanmerking als Topkandidaat) of kleine woning (komt onder *lichtjes afwijkend*), instapklaar
 - **Transactie:** Koop
-- **Budget & Prijsplafond 
-     - richt budget; ~€200.000 – €400.000 all-in na kosten/bieden
-     - Tot €400.000 is aanvaardbaar omdat er bij panden die al langer te koop staan onderhandelingsruimte is voor een lager bod. *Let op: verplichte bij-aan-te-kopen garage/staanplaats telt mee in dit plafond.*
-  - **Nieuwbouw (21% BTW, vaste prijzen zonder onderhandelingsmarge):** Maximaal **~€330.000 excl. BTW** (incl. eventuele verplichte staanplaats/berging), zodat de totaalkost binnen het all-in eindbudget blijft.
-- **Slaapkamers:** Minimaal **1 aparte slaapkamer** (2+ slaapkamers is een duidelijk pluspunt)
+- **Budget & Prijsplafond:**
+  - **Richtbudget:** **€220.000 – €380.000** all-in na kosten/bieden.
+  - **Bestaande bouw (2% registratierechten):** **€220.000 – €380.000** vraagprijs. Tot €380.000 is aanvaardbaar omdat er bij panden die al langer te koop staan onderhandelingsruimte is voor een lager bod. *Let op: verplichte bij-aan-te-kopen garage/staanplaats telt mee in dit plafond.*
+  - **Nieuwbouw (21% BTW, vaste prijzen zonder onderhandelingsmarge):** Maximaal **~€315.000 excl. BTW** (incl. eventuele verplichte staanplaats/berging), zodat de totaalkost binnen het all-in eindbudget (≤ €380.000) blijft.
+- **Slaapkamers:** Minimaal **1 aparte slaapkamer** (2+ slaapkamers is een pluspunt)
 - **Energie (EPC):** Label **A, B of C** voor Topkandidaten (geen renovatieplicht); **EPC D** kan enkel onder *lichtjes afwijkend*
 - **Mobiliteit & Ligging:**
   - **Niet aan een drukke straat** (rustige woonstraat zonder zware verkeers- of geluidsoverlast)
@@ -56,13 +56,13 @@ Interessante alternatieven wanneer het aanbod of de prijs-kwaliteitverhouding ne
 - **Pluspunten (wegen positief mee in beoordeling/ranking, maar zijn geen uitsluitingscriterium voor een Topkandidaat):**
   - Recent gebouw (jonger dan 15 jaar / bouwjaar ≥ 2011) of betaalbare nieuwbouw
   - Terras of kleine tuin
-  - 2 of meer slaapkamers
+  - 2 slaapkamers
   - Eigen garage of staanplaats
   - Al langer te koop (onderhandelingsmarge) of recente prijsdaling
 
 ### Indelingsregels
 1. **Topkandidaat (*voldoet aan alle criteria*):**
-   - **Enkel appartement / duplex** (géén huizen) in **Zone 1 (< 5 km)** + **rustige straat** + **instapklaar** + **EPC A, B of C** + **min. 1 aparte slaapkamer** + **binnen budget** (≤ €400.000 bestaande bouw / ≤ ~€330.000 excl. BTW nieuwbouw). *Oudere bouw of ontbreken van een terras sluit een appartement dus niet uit als Topkandidaat zolang het instapklaar is en EPC A/B/C haalt.*
+   - **Enkel appartement / duplex** (géén huizen) in **Zone 1 (< 5 km)** + **rustige straat** + **instapklaar** + **EPC A, B of C** + **min. 1 aparte slaapkamer** + **binnen budget** (€220.000 – €380.000 bestaande bouw / ≤ ~€315.000 excl. BTW nieuwbouw). *Oudere bouw of ontbreken van een terras sluit een appartement dus niet uit als Topkandidaat zolang het instapklaar is en EPC A/B/C haalt.*
 2. **Lichtjes afwijkende kandidaat:**
    - Instapklare **woning / huis** in Zone 1, sterke kandidaat in **Zone 2 (5 – 10 km)** (met rustige ligging en EPC A/B/C), óf een goed appartement in **Zone 1** met **EPC D** (geen renovatieplicht) of een kleine randafwijking.
 3. **Harde uitsluitingen (*niet opnemen*):**
@@ -126,11 +126,16 @@ Bij **elke zoekrun** worden actief **alle 7 zoekkanalen** geraadpleegd en onderl
   - Schrijf het bijgewerkte rapport altijd eerst lokaal weg naar `public/index.html` (voorzien van `<meta name="robots" content="noindex, nofollow">` zodat zoekmachines de pagina niet indexeren).
   - Publiceer `public/index.html` pas naar **GitHub Pages** wanneer daarom gevraagd wordt: commit de wijzigingen (`public/index.html` en `data/panden.json`) en push naar de `main`-branch van `IvanBelis/immo`, waarna GitHub Actions (`.github/workflows/pages.yml`) de map `public/` automatisch uitrolt naar:
     https://ivanbelis.github.io/immo/
-
+ 
 ---
 
-## Eerste Initiële Opdracht
+## Opdracht
 
 1. Zoek geschikte kandidaten over alle 7 kanalen die voldoen aan de bovenstaande criteria.
-2. Registreer ze in `data/panden.json` en beschouw bij deze nulmeting alle actieve kandidaten als **nieuwe** kandidaten (ook als ze al langere tijd te koop staan; vermeld wel hun looptijd te koop voor de onderhandelingsmarge).
-3. Genereer het zelfstandige rapport in `public/index.html` en **publiceer meteen** naar **GitHub Pages**.
+2. Werk `data/panden.json` **incrementeel** bij ten opzichte van de vorige run:
+   - Registreer nieuw verschenen panden als **nieuwe** kandidaten (met looptijd te koop voor de onderhandelingsmarge).
+   - Verplaats eerder gemelde actieve panden naar **Eerder gemelde kandidaten**, werk `last_seen` bij en markeer eventuele **prijsdalingen** in `price_history`.
+   - Verplaats verkochte of niet langer actieve panden naar het **ingeklapte archief**.
+3. Maak eerst een backup van de huidige `public/index.html` met een timestamp in de bestandsnaam in de map `backups/` (genegeerd via `.gitignore` en niet gepubliceerd op GitHub Pages).
+4. Genereer het zelfstandige rapport in `public/index.html` (enkel lokaal; pas publiceren naar GitHub Pages wanneer daarom gevraagd wordt).
+

@@ -13,14 +13,14 @@ Volg bij elke zoek- en rapportageopdracht in dit project strikt deze afspraken (
    - **Zone 2 (5 – 10 km – komt bij 'Lichtjes afwijkend'):** `2830` (Blaasveld/Tisselt), `2870` (Puurs/Breendonk), `2620` (Hemiksem), `2550` (Kontich/Waarloos), `1880` (Kapelle-op-den-Bos), `1840` (Londerzeel), `2650`/`2610`/`2660` (Edegem/Wilrijk/Hoboken), `2570` (Duffel). *(Mechelen `2800`/`2801` en Bornem `2880` niet meenemen: te ver.)*
 
 3. **Criteria & Classificatie:**
-   - **Budget (all-in streefbudget ~€375.000 – €400.000 na kosten/bieden):**
-     - *Bestaande bouw (2% reg.):* `250.000` – `400.000` EUR vraagprijs (verplichte bij-aan-te-kopen staanplaats/garage meetellen!). Panden rond €400.000 die al langer te koop staan zijn interessant wegens onderhandelingsruimte.
-     - *Nieuwbouw (21% BTW, vaste prijs):* max. `~330.000` EUR excl. BTW (incl. verplichte staanplaats/berging).
+   - **Budget (richtbudget €220.000 – €380.000 all-in na kosten/bieden):**
+     - *Bestaande bouw (2% reg.):* `220.000` – `380.000` EUR vraagprijs (verplichte bij-aan-te-kopen staanplaats/garage meetellen!). Panden rond €380.000 die al langer te koop staan zijn interessant wegens onderhandelingsruimte.
+     - *Nieuwbouw (21% BTW, vaste prijs):* max. `~315.000` EUR excl. BTW (incl. verplichte staanplaats/berging).
    - **Topkandidaat:** Enkel **appartement / duplex** (géén huizen/woningen) in Zone 1 + rustige straat + instapklaar + min. 1 aparte slaapkamer + **EPC A, B of C** (ongeacht bouwjaar of buitenruimte) + parkeermogelijkheid. *Pluspunten voor hogere ranking:* bouwjaar ≥ 2011 / nieuwbouw, terras/kleine tuin, 2+ slaapkamers, eigen garage/staanplaats, lange looptijd te koop of prijsdaling.
    - **Lichtjes afwijkend:** Instapklare **woning/huis** in Zone 1, goede kandidaat in **Zone 2** (5–10 km), of appartement in **Zone 1** met **EPC D** of kleine randafwijking.
    - **Hard uitsluiten:** EPC E/F (renovatieplicht), opknappers/bouwvallen, pal aan drukke steenwegen/gewestwegen (A12, N177, N16, zware verkeersdrukte), studio's zonder aparte slaapkamer, **assistentiewoningen/serviceflats** en **lijfrente/naakte eigendom**. *(Geen m²-ondergrens en geen uitsluiting op verhuurd of ontbreken lift, wel altijd vermelden.)*
 
 4. **Statusregister & Rapportage:**
    - Houd alle panden, prijshistoriek (`price_history`), eerste/laatste vinddatum en status (`actief`, `verkocht`, `afgekeurd`, `favoriet`) bij in `data/panden.json`. Markeer prijsdalingen opvallend en klap verkochte/afgekeurde panden onderaan in.
-   - Genereer altijd één zelfstandig (single-file) `public/index.html` met bijwerkdatum, inklapbare interactieve filters (standaard ingeklapt op mobiel) en Google Maps/Street View-links.
-   - Publiceer `public/index.html` naar **GitHub Pages** (`https://ivanbelis.github.io/immo/`, via `git commit` & `git push` naar `main`) wanneer de gebruiker om publicatie vraagt (inclusief bij de eerste initiële opdracht).
+   - Maak vóór elke update een backup van de huidige `public/index.html` met timestamp in `backups/` (genegeerd via `.gitignore`). Genereer daarna één zelfstandig (single-file) `public/index.html` met bijwerkdatum, inklapbare interactieve filters (standaard ingeklapt op mobiel) en Google Maps/Street View-links.
+   - Publiceer `public/index.html` pas naar **GitHub Pages** (`https://ivanbelis.github.io/immo/`, via `git commit` & `git push` naar `main`) wanneer de gebruiker expliciet om publicatie vraagt.
